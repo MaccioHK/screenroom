@@ -1,8 +1,10 @@
-# Screenroom — title-first country search (NOT DEPLOYED)
+# Screenroom — title-first country search
 
-This is the development branch `feature/title-country-search`, based on production commit `3e3ca4440bdff9565e59bdc5effa131f0f4ecb85`.
+Production frontend: https://macciohk.github.io/screenroom/
 
-**Do not merge into `gh-pages` or deploy the backend without a separate user request.** Neither the GitHub Pages website nor its production API has been updated for this change. `config.js` intentionally uses a local API instead of the production API, which does not have the new routes.
+Production API: https://screenroom-github-api.will-tony-ch-4601.chatgpt.site
+
+This release promotes the approved private-test version. Prior public files are preserved on `v1.3-before-country-search`; the development branch and private test site remain separate.
 
 ## User flow
 
@@ -22,7 +24,7 @@ Node.js 22+ is sufficient; no npm installation or API key is needed.
 node dev-server.mjs
 ```
 
-Open `http://127.0.0.1:3000`. The local server builds the worker, serves the frontend and proxies requests to the public data source. Outbound HTTPS to `apis.justwatch.com` is required. `PORT` can select another port.
+Open `http://127.0.0.1:3000`. For fully local testing, temporarily set SCREENROOM_API_ORIGIN to an empty string in config.js. The local server builds the worker, serves the frontend and proxies requests to the public data source. Outbound HTTPS to `apis.justwatch.com` is required. `PORT` can select another port.
 
 ```sh
 node tests/genres-ratings.test.mjs
@@ -54,7 +56,7 @@ node scripts/check-live-country-search.mjs
 
 `GET /api/availability?id=ts21698&countries=TW,JP,KR,TH` returns exact-ID country results and timestamps. ID and countries are validated against a bounded whitelist; batches above 12 are rejected.
 
-The original `/api/catalog` route remains available for backward compatibility, but no old production deployment is changed by this branch. `backend/build.mjs` produces a standalone Worker ES module locally. No hosting project, deployment workflow, production branch or runtime setting is changed by running it.
+The original `/api/catalog` route remains available for backward compatibility, but no old production deployment is changed by this branch. `backend/build.mjs` produces a standalone Worker ES module locally. Running the local build script does not deploy anything.
 
 ## Set coverage
 
