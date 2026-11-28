@@ -75,3 +75,10 @@ Series mode initially clears genre filters and lists all verified members, inclu
 The source client limits concurrency, caches successful public source responses in bounded memory and surfaces HTTP 429 with Retry-After. It never retries rate limits automatically, uses no hosting `caches.default`, and never substitutes fuzzy title results when relationship data fails.
 
 API routes: `/api/series?q=Terminator`, `/api/series/members?id=Q620588&page=0`, `/api/series/resolve?id=Q620588&members=Q162255,Q94713` (up to 8 members per resolution batch).
+
+
+### Sequel chains without a franchise entity
+
+When no explicit media-franchise/film-series root is found, Series mode follows current Wikidata `P155` (follows) and `P156` (followed by) claims in both directions, including inverse claims. Every endpoint must be an eligible film/TV work; text similarity, shared actors, `P144` adaptations, games and deprecated claims cannot bridge the graph. Connected components with at least two verified works are offered as **前後作系列**, distinct from a full franchise/universe. Any instalment can be the search entry point. The earliest known release anchors the resulting option.
+
+This is a general graph fallback, not a hardcoded 逃學威龍 list. It covers its three films (1991/1992/1993) using the source's actual sequel links despite the lack of a separate franchise entity. Streaming metadata still requires exact external IDs; unresolved members are retained. Traversal is bounded to 8 rounds, 100 inspected entities and 50 inverse hits per round, reports partial coverage on any limit, and never claims that a sequel chain exhausts all franchise spin-offs. Successful complete components are cached in bounded memory for 15 minutes.

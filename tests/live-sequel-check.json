@@ -1,0 +1,98 @@
+{
+  "checkedOn": "2026-11-28",
+  "query": "逃學威龍",
+  "candidate": {
+    "id": "Q3071625",
+    "title": "逃學威龍 · 前後作系列",
+    "originalTitle": "Fight Back to School",
+    "description": "已核實 3 部影視作品的 P155／P156 前作與續作關係；不是獨立影視宇宙項目。",
+    "kind": "sequel-chain",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q3071625"
+  },
+  "partial": false,
+  "members": [
+    {
+      "wikidataId": "Q3071625",
+      "title": "Fight Back to School",
+      "year": 1991,
+      "justwatchId": "tm8809",
+      "metadataStatus": "matched",
+      "evidence": [
+        {
+          "property": "P156",
+          "target": "Q13634557",
+          "edgeFrom": "Q3071625",
+          "edgeTo": "Q13634557",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q3071625#P156"
+        },
+        {
+          "property": "P155",
+          "target": "Q3071625",
+          "edgeFrom": "Q13634557",
+          "edgeTo": "Q3071625",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q13634557#P155"
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q13634557",
+      "title": "Fight Back to School II",
+      "year": 1992,
+      "justwatchId": "tm127140",
+      "metadataStatus": "matched",
+      "evidence": [
+        {
+          "property": "P156",
+          "target": "Q13634557",
+          "edgeFrom": "Q3071625",
+          "edgeTo": "Q13634557",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q3071625#P156"
+        },
+        {
+          "property": "P155",
+          "target": "Q3071625",
+          "edgeFrom": "Q13634557",
+          "edgeTo": "Q3071625",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q13634557#P155"
+        },
+        {
+          "property": "P156",
+          "target": "Q1015816",
+          "edgeFrom": "Q13634557",
+          "edgeTo": "Q1015816",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q13634557#P156"
+        },
+        {
+          "property": "P155",
+          "target": "Q13634557",
+          "edgeFrom": "Q1015816",
+          "edgeTo": "Q13634557",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q1015816#P155"
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q1015816",
+      "title": "Fight Back to School III",
+      "year": 1993,
+      "justwatchId": "tm190709",
+      "metadataStatus": "matched",
+      "evidence": [
+        {
+          "property": "P156",
+          "target": "Q1015816",
+          "edgeFrom": "Q13634557",
+          "edgeTo": "Q1015816",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q13634557#P156"
+        },
+        {
+          "property": "P155",
+          "target": "Q13634557",
+          "edgeFrom": "Q1015816",
+          "edgeTo": "Q13634557",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q1015816#P155"
+        }
+      ]
+    }
+  ]
+}
