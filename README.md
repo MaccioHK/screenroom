@@ -61,3 +61,17 @@ The original `/api/catalog` route remains available for backward compatibility, 
 ## Set coverage
 
 ALL imposes no genre predicate on the returned candidate or saved-list universe U. Named category predicates form a union C; Others is U minus C. Unknown, missing and otherwise unmatched tags remain in Others. C and Others are disjoint and together equal U. This guarantees classification coverage of the candidate set, not completeness of every streaming library.
+
+## Series / franchise mode
+
+The search-mode option distinguishes text title search from verified franchise membership. Series mode resolves a Wikidata media-franchise or film-series entity, follows explicit `P8345` (media franchise), `P179` (part of series), `P361` (part of) and `P527` (has part) links and checks the actual current claims. Inverse-search hits are discovery candidates only, not membership evidence. Actor, character, game, season and same-name matches are not admitted as franchise films/TV merely by their names.
+
+A small, source-cited supplement registry covers verified gaps in the graph. Terminator Zero is attached to the Terminator root by Netflix's official statement that it belongs to that universe; the UI identifies this as an official-source supplement, not as a Wikidata claim. The registry is an additive correction mechanism, not a general text-similarity fallback.
+
+Verified members remain visible even if no streaming metadata can be resolved. Wikidata member identities map to JustWatch records only by exact IMDb title IDs or exact TMDB movie/TV IDs plus media type. Names are used to retrieve candidates, never to accept them as the same work. Movie and TV TMDB namespaces stay separate. Metadata resolution uses TW/US/JP reference indexes; lack of a match means unresolved, not unavailable.
+
+Series mode initially clears genre filters and lists all verified members, including personally hidden ones. Filters can then be applied, and the header displays the total membership count and filtered count. Members sort by release/first-air year, not by fictional timeline; alternate continuities are not merged into a single asserted chronology. Paginated source results display a Load more control and a not-fully-loaded notice. Sources can be incomplete, so this is a source-evidenced list rather than a claim to exhaust every possible adaptation or future work.
+
+The source client limits concurrency, caches successful public source responses in bounded memory and surfaces HTTP 429 with Retry-After. It never retries rate limits automatically, uses no hosting `caches.default`, and never substitutes fuzzy title results when relationship data fails.
+
+API routes: `/api/series?q=Terminator`, `/api/series/members?id=Q620588&page=0`, `/api/series/resolve?id=Q620588&members=Q162255,Q94713` (up to 8 members per resolution batch).

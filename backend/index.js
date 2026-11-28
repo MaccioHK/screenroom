@@ -1,3 +1,4 @@
+import {findSeries,seriesMembers,resolveSeriesMembers} from './series.js';
 import {searchTitles,fetchAvailability,validateAvailability} from './discovery.js';
 import {parseParams, fetchCatalogue} from './api.js';
 const origin='https://macciohk.github.io';
@@ -7,6 +8,15 @@ export default {async fetch(request){
  if(request.method!=='GET')return Response.json({error:'Method not allowed'},{status:405,headers});
  const url=new URL(request.url);
  if(url.pathname==='/')return Response.json({service:'Screenroom regional catalogue API',status:'ok'},{headers});
+ if(url.pathname==='/api/series'){
+  try{return Response.json(await findSeries(url.searchParams.get('q')||''),{headers});}catch(e){return Response.json({error:e.message},{status:e.name==='SeriesRateLimitError'?429:502,headers:e.retryAfter?{...headers,'retry-after':e.retryAfter}:headers});}
+ }
+ if(url.pathname==='/api/series/members'){
+  try{return Response.json(await seriesMembers(url.searchParams.get('id')||'',Number(url.searchParams.get('page')||'0')),{headers});}catch(e){return Response.json({error:e.message},{status:e.name==='SeriesRateLimitError'?429:502,headers:e.retryAfter?{...headers,'retry-after':e.retryAfter}:headers});}
+ }
+ if(url.pathname==='/api/series/resolve'){
+  try{return Response.json(await resolveSeriesMembers(url.searchParams.get('id')||'',(url.searchParams.get('members')||'').split(',')),{headers});}catch(e){return Response.json({error:e.message},{status:e.name==='SeriesRateLimitError'?429:502,headers:e.retryAfter?{...headers,'retry-after':e.retryAfter}:headers});}
+ }
  if(url.pathname==='/api/search'){
   try{return Response.json(await searchTitles((url.searchParams.get('q')||'').trim()),{headers});}catch(e){return Response.json({error:e.message},{status:502,headers});}
  }

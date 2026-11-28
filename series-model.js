@@ -1,0 +1,3 @@
+export function mergeSeriesMembers(current,incoming){const map=new Map(current.map(f=>[f.seriesMemberId,f]));for(const f of incoming){if(!f.seriesMemberId)continue;const old=map.get(f.seriesMemberId);if(!old||f.metadataStatus==='matched'||old.metadataStatus!=='matched')map.set(f.seriesMemberId,f);}return chronologicalSeries([...map.values()]);}
+export function chronologicalSeries(items){return [...items].sort((a,b)=>(a.year??9999)-(b.year??9999)||a.en.localeCompare(b.en));}
+export function seriesCounts(items){return {total:items.length,movies:items.filter(f=>f.type==='movie').length,drama:items.filter(f=>f.type==='drama').length,matched:items.filter(f=>f.metadataStatus==='matched').length,unresolved:items.filter(f=>f.metadataStatus!=='matched').length};}

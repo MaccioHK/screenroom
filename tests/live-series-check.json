@@ -1,0 +1,421 @@
+{
+  "checkedOn": "2026-11-28",
+  "note": "Observed live source results, not an exhaustive library guarantee. Series membership is distinct from streaming availability.",
+  "terminator": {
+    "root": {
+      "id": "Q620588",
+      "title": "魔鬼終結者系列電影",
+      "originalTitle": "Terminator",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q620588"
+    },
+    "partial": false,
+    "nextPage": null,
+    "members": [
+      {
+        "wikidataId": "Q162255",
+        "title": "The Terminator",
+        "year": 1984,
+        "type": "movie",
+        "evidence": [
+          {
+            "property": "P8345",
+            "target": "Q620588",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q162255#P8345",
+            "via": null
+          },
+          {
+            "property": "P179",
+            "target": "Q98063049",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q162255#P179",
+            "via": "https://www.wikidata.org/wiki/Q620588#P527"
+          },
+          {
+            "property": "P527",
+            "target": "Q98063049",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q98063049#P527"
+          }
+        ],
+        "metadataStatus": "matched",
+        "justwatchId": "tm163236"
+      },
+      {
+        "wikidataId": "Q170564",
+        "title": "Terminator 2",
+        "year": 1991,
+        "type": "movie",
+        "evidence": [
+          {
+            "property": "P8345",
+            "target": "Q620588",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q170564#P8345",
+            "via": null
+          },
+          {
+            "property": "P179",
+            "target": "Q98063049",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q170564#P179",
+            "via": "https://www.wikidata.org/wiki/Q620588#P527"
+          },
+          {
+            "property": "P527",
+            "target": "Q98063049",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q98063049#P527"
+          }
+        ],
+        "metadataStatus": "matched",
+        "justwatchId": "tm8613"
+      },
+      {
+        "wikidataId": "Q728267",
+        "title": "T2-3D: Battle Across Time",
+        "year": 1996,
+        "type": "movie",
+        "evidence": [
+          {
+            "property": "P8345",
+            "target": "Q620588",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q728267#P8345",
+            "via": null
+          }
+        ],
+        "metadataStatus": "unmatched",
+        "justwatchId": "series-Q728267"
+      },
+      {
+        "wikidataId": "Q29054009",
+        "title": "Terminator 3: Rise of the Machines",
+        "year": 2003,
+        "type": "movie",
+        "evidence": [
+          {
+            "property": "P8345",
+            "target": "Q620588",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q29054009#P8345",
+            "via": null
+          },
+          {
+            "property": "P179",
+            "target": "Q98063049",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q29054009#P179",
+            "via": "https://www.wikidata.org/wiki/Q620588#P527"
+          },
+          {
+            "property": "P527",
+            "target": "Q98063049",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q98063049#P527"
+          }
+        ],
+        "metadataStatus": "matched",
+        "justwatchId": "tm137143"
+      },
+      {
+        "wikidataId": "Q94713",
+        "title": "Terminator: The Sarah Connor Chronicles",
+        "year": 2008,
+        "type": "drama",
+        "evidence": [
+          {
+            "property": "P8345",
+            "target": "Q620588",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q94713#P8345",
+            "via": null
+          }
+        ],
+        "metadataStatus": "matched",
+        "justwatchId": "ts20549"
+      },
+      {
+        "wikidataId": "Q191543",
+        "title": "Terminator Salvation",
+        "year": 2009,
+        "type": "movie",
+        "evidence": [
+          {
+            "property": "P8345",
+            "target": "Q620588",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q191543#P8345",
+            "via": null
+          },
+          {
+            "property": "P179",
+            "target": "Q98063049",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q191543#P179",
+            "via": "https://www.wikidata.org/wiki/Q620588#P527"
+          },
+          {
+            "property": "P527",
+            "target": "Q98063049",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q98063049#P527"
+          }
+        ],
+        "metadataStatus": "matched",
+        "justwatchId": "tm154470"
+      },
+      {
+        "wikidataId": "Q4455892",
+        "title": "Terminator Salvation: The Machinima Series",
+        "year": 2009,
+        "type": "drama",
+        "evidence": [
+          {
+            "property": "P8345",
+            "target": "Q620588",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q4455892#P8345",
+            "via": null
+          }
+        ],
+        "metadataStatus": "matched",
+        "justwatchId": "ts23777"
+      },
+      {
+        "wikidataId": "Q15140437",
+        "title": "Terminator Genisys",
+        "year": 2015,
+        "type": "movie",
+        "evidence": [
+          {
+            "property": "P8345",
+            "target": "Q620588",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q15140437#P8345",
+            "via": null
+          },
+          {
+            "property": "P179",
+            "target": "Q98063049",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q15140437#P179",
+            "via": "https://www.wikidata.org/wiki/Q620588#P527"
+          },
+          {
+            "property": "P527",
+            "target": "Q98063049",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q98063049#P527"
+          }
+        ],
+        "metadataStatus": "matched",
+        "justwatchId": "tm136924"
+      },
+      {
+        "wikidataId": "Q39072454",
+        "title": "Terminator: Dark Fate",
+        "year": 2019,
+        "type": "movie",
+        "evidence": [
+          {
+            "property": "P8345",
+            "target": "Q620588",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q39072454#P8345",
+            "via": null
+          },
+          {
+            "property": "P179",
+            "target": "Q98063049",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q39072454#P179",
+            "via": "https://www.wikidata.org/wiki/Q620588#P527"
+          },
+          {
+            "property": "P527",
+            "target": "Q98063049",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q98063049#P527"
+          }
+        ],
+        "metadataStatus": "matched",
+        "justwatchId": "tm12196"
+      },
+      {
+        "wikidataId": "Q125996495",
+        "title": "Terminator Zero",
+        "year": 2024,
+        "type": "drama",
+        "evidence": [
+          {
+            "property": "official",
+            "target": "Q620588",
+            "sourceUrl": "https://www.netflix.com/tudum/articles/terminator-anime-release-date-photos-news",
+            "label": "Netflix: TERMINATOR ZERO is part of the Terminator universe",
+            "checkedOn": "2026-11-28"
+          }
+        ],
+        "metadataStatus": "matched",
+        "justwatchId": "ts411186"
+      }
+    ]
+  },
+  "johnWick": {
+    "root": {
+      "id": "Q29554576",
+      "title": "捍衛任務系列",
+      "originalTitle": "John Wick",
+      "sourceUrl": "https://www.wikidata.org/wiki/Q29554576"
+    },
+    "partial": false,
+    "nextPage": null,
+    "members": [
+      {
+        "wikidataId": "Q15732802",
+        "title": "John Wick",
+        "year": 2014,
+        "type": "movie",
+        "evidence": [
+          {
+            "property": "P8345",
+            "target": "Q29554576",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q15732802#P8345",
+            "via": null
+          },
+          {
+            "property": "P179",
+            "target": "Q106544377",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q15732802#P179",
+            "via": "https://www.wikidata.org/wiki/Q29554576#P527"
+          },
+          {
+            "property": "P527",
+            "target": "Q106544377",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q106544377#P527"
+          }
+        ],
+        "metadataStatus": "not_checked",
+        "justwatchId": null
+      },
+      {
+        "wikidataId": "Q21451640",
+        "title": "John Wick: Chapter 2",
+        "year": 2017,
+        "type": "movie",
+        "evidence": [
+          {
+            "property": "P8345",
+            "target": "Q29554576",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q21451640#P8345",
+            "via": null
+          },
+          {
+            "property": "P179",
+            "target": "Q106544377",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q21451640#P179",
+            "via": "https://www.wikidata.org/wiki/Q29554576#P527"
+          },
+          {
+            "property": "P527",
+            "target": "Q106544377",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q106544377#P527"
+          }
+        ],
+        "metadataStatus": "not_checked",
+        "justwatchId": null
+      },
+      {
+        "wikidataId": "Q52951815",
+        "title": "John Wick: Chapter 3 – Parabellum",
+        "year": 2019,
+        "type": "movie",
+        "evidence": [
+          {
+            "property": "P8345",
+            "target": "Q29554576",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q52951815#P8345",
+            "via": null
+          },
+          {
+            "property": "P179",
+            "target": "Q106544377",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q52951815#P179",
+            "via": "https://www.wikidata.org/wiki/Q29554576#P527"
+          },
+          {
+            "property": "P527",
+            "target": "Q106544377",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q106544377#P527"
+          }
+        ],
+        "metadataStatus": "not_checked",
+        "justwatchId": null
+      },
+      {
+        "wikidataId": "Q80322358",
+        "title": "John Wick: Chapter 4",
+        "year": 2023,
+        "type": "movie",
+        "evidence": [
+          {
+            "property": "P8345",
+            "target": "Q29554576",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q80322358#P8345",
+            "via": null
+          },
+          {
+            "property": "P179",
+            "target": "Q106544377",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q80322358#P179",
+            "via": "https://www.wikidata.org/wiki/Q29554576#P527"
+          },
+          {
+            "property": "P527",
+            "target": "Q106544377",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q106544377#P527"
+          }
+        ],
+        "metadataStatus": "not_checked",
+        "justwatchId": null
+      },
+      {
+        "wikidataId": "Q47287975",
+        "title": "The Continental",
+        "year": 2023,
+        "type": "drama",
+        "evidence": [
+          {
+            "property": "P527",
+            "target": "Q29554576",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q29554576#P527"
+          }
+        ],
+        "metadataStatus": "not_checked",
+        "justwatchId": null
+      },
+      {
+        "wikidataId": "Q84713105",
+        "title": "Ballerina",
+        "year": 2025,
+        "type": "movie",
+        "evidence": [
+          {
+            "property": "P8345",
+            "target": "Q29554576",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q84713105#P8345",
+            "via": null
+          }
+        ],
+        "metadataStatus": "not_checked",
+        "justwatchId": null
+      },
+      {
+        "wikidataId": "Q121862910",
+        "title": "John Wick: Chapter 5",
+        "year": null,
+        "type": "movie",
+        "evidence": [
+          {
+            "property": "P8345",
+            "target": "Q29554576",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q121862910#P8345",
+            "via": null
+          },
+          {
+            "property": "P179",
+            "target": "Q106544377",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q121862910#P179",
+            "via": "https://www.wikidata.org/wiki/Q29554576#P527"
+          },
+          {
+            "property": "P527",
+            "target": "Q106544377",
+            "sourceUrl": "https://www.wikidata.org/wiki/Q106544377#P527"
+          }
+        ],
+        "metadataStatus": "not_checked",
+        "justwatchId": null
+      }
+    ]
+  }
+}
