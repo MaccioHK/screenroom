@@ -1,10 +1,10 @@
-import {GENRES,matchesGenre,primaryRating} from './filters.js';
-import {requestJSON} from './catalog-api.js';
-import {lookupPublicIP,lookupGeo} from './network-api.js';
-import {shuffle,interleave,escapeHTML as esc} from './catalog.js';
-import {legacy} from './legacy.js';
-import {MARKETS,MARKET_SOURCE} from './markets.js';
-import {availabilityGroups,coverageSummary,scanAvailability,KIND_LABELS} from './availability-model.js';
+import {GENRES,matchesGenre,primaryRating} from './filters.js?v=20261128-country-search';
+import {requestJSON} from './catalog-api.js?v=20261128-country-search';
+import {lookupPublicIP,lookupGeo} from './network-api.js?v=20261128-country-search';
+import {shuffle,interleave,escapeHTML as esc} from './catalog.js?v=20261128-country-search';
+import {legacy} from './legacy.js?v=20261128-country-search';
+import {MARKETS,MARKET_SOURCE} from './markets.js?v=20261128-country-search';
+import {availabilityGroups,coverageSummary,scanAvailability,KIND_LABELS} from './availability-model.js?v=20261128-country-search';
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
 const dialog=$('#detail'),remote=$('#remote');
 let selectedGenre='all',view='all',provider='all',query='',catalog=null,current=null,controller=null,sequence=0,lucky={movie:null,drama:null};
