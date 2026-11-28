@@ -17,7 +17,7 @@ test('The global Family filter survives all eight tab renders and Lucky draws',(
  const document={querySelector:s=>{if(!nodes.has(s))nodes.set(s,element());return nodes.get(s)},querySelectorAll:()=>[],addEventListener(){}};
  document.querySelector('#sort').value='default';
  const context=vm.createContext({document,console,Intl,Option:class{},localStorage:{getItem:()=>null},setTimeout,clearTimeout,GENRES,matchesGenre,primaryRating,shuffle,interleave,esc:escapeHTML,legacy:[],fixture:{movies:[family,horror,adult],shows:[familyShow],trendingMovies:[horror,family],trendingShows:[familyShow]},libraryFixture:{a:{status:'later',film:family},b:{status:'later',film:horror},c:{status:'seen',film:familyShow},d:{status:'seen',film:adult},e:{status:'hidden',film:{...family,id:'hidden-family',title:'Hidden Family'}},f:{status:'hidden',film:horror}}});
- let source=fs.readFileSync('app.js','utf8').replace(/^import .*;\n/gm,'').replace('render();checkIP();','render();');
+ let source=fs.readFileSync('app.js','utf8').replace(/^import .*;\n/gm,'').replace(/startApp\(\);\s*$/,'');
  vm.runInContext(source,context);assert.equal(vm.runInContext('selectedGenre',context),'all');
  vm.runInContext("selectedGenre='family';catalog=fixture;library=libraryFixture;",context);
  for(const view of ['all','movie','drama','lucky-movie','lucky-drama','later','seen','hidden']){vm.runInContext(`view=${JSON.stringify(view)};render();`,context);const html=nodes.get('#content').innerHTML;assert.ok(!html.includes('Horror Movie'),view);assert.ok(!html.includes('Adult Movie'),view);assert.match(html,/Family/,view);assert.equal(vm.runInContext('selectedGenre',context),'family');}

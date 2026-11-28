@@ -1,3 +1,4 @@
+import {searchTitles,fetchAvailability,validateAvailability} from './discovery.js';
 import {parseParams, fetchCatalogue} from './api.js';
 const origin='https://macciohk.github.io';
 const headers={'content-type':'application/json; charset=utf-8','access-control-allow-origin':origin,'access-control-allow-methods':'GET, OPTIONS','vary':'Origin','cache-control':'no-store'};
@@ -6,6 +7,14 @@ export default {async fetch(request){
  if(request.method!=='GET')return Response.json({error:'Method not allowed'},{status:405,headers});
  const url=new URL(request.url);
  if(url.pathname==='/')return Response.json({service:'Screenroom regional catalogue API',status:'ok'},{headers});
+ if(url.pathname==='/api/search'){
+  try{return Response.json(await searchTitles((url.searchParams.get('q')||'').trim()),{headers});}catch(e){return Response.json({error:e.message},{status:502,headers});}
+ }
+ if(url.pathname==='/api/availability'){
+  const id=url.searchParams.get('id')||'',countries=(url.searchParams.get('countries')||'').split(',');
+  try{validateAvailability(id,countries);}catch(e){return Response.json({error:e.message},{status:400,headers});}
+  try{return Response.json(await fetchAvailability(id,countries),{headers});}catch(e){return Response.json({error:e.message},{status:502,headers});}
+ }
  if(url.pathname!=='/api/catalog')return Response.json({error:'Not found'},{status:404,headers});
  try{let params;try{params=parseParams(url)}catch(e){return Response.json({error:e.message},{status:400,headers})}
  const data=await fetchCatalogue(params);return Response.json(data,{headers});

@@ -1,0 +1,16 @@
+{
+  "checkedAt": "2026-11-28T16:57:42.878Z",
+  "title": {
+    "id": "ts21698",
+    "name": "Friends",
+    "year": 1994
+  },
+  "coverage": {
+    "total": 129,
+    "checked": 129,
+    "failed": 0,
+    "pending": 0
+  },
+  "listedCountries": 121,
+  "note": "Read-only source test; this report is not live UI data and is not a guarantee of streaming-platform playback."
+}
