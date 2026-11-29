@@ -1,3 +1,4 @@
+import {fetchEnglishTitles,validateEnglishTitleIds} from './titles.js';
 import {findSeries,seriesMembers,resolveSeriesMembers} from './series.js';
 import {searchTitles,fetchAvailability,validateAvailability} from './discovery.js';
 import {parseParams, fetchCatalogue} from './api.js';
@@ -16,6 +17,10 @@ export default {async fetch(request){
  }
  if(url.pathname==='/api/series/resolve'){
   try{return Response.json(await resolveSeriesMembers(url.searchParams.get('id')||'',(url.searchParams.get('members')||'').split(',')),{headers});}catch(e){return Response.json({error:e.message},{status:e.name==='SeriesRateLimitError'?429:502,headers:e.retryAfter?{...headers,'retry-after':e.retryAfter}:headers});}
+ }
+ if(url.pathname==='/api/titles/english'){
+  const ids=(url.searchParams.get('ids')||'').split(',');try{validateEnglishTitleIds(ids);}catch(e){return Response.json({error:e.message},{status:400,headers});}
+  try{return Response.json(await fetchEnglishTitles(ids),{headers});}catch(e){return Response.json({error:e.message},{status:502,headers});}
  }
  if(url.pathname==='/api/search'){
   try{return Response.json(await searchTitles((url.searchParams.get('q')||'').trim()),{headers});}catch(e){return Response.json({error:e.message},{status:502,headers});}

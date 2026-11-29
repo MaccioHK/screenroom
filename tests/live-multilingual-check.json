@@ -1,0 +1,159 @@
+{
+  "checkedOn": "2026-11-29",
+  "note": "Observed source-provided English localization, not a guarantee for every title or input language.",
+  "examples": [
+    {
+      "query": "賭神",
+      "top": [
+        {
+          "id": "tm144139",
+          "title": "赌神",
+          "englishTitle": "God of Gamblers",
+          "originalTitle": "賭神"
+        },
+        {
+          "id": "ts78053",
+          "title": "狂赌之渊",
+          "englishTitle": "Kakegurui",
+          "originalTitle": "賭ケグルイ"
+        },
+        {
+          "id": "ts285960",
+          "title": "CSI犯罪現場：賭城",
+          "englishTitle": "CSI: Vegas",
+          "originalTitle": "CSI: Vegas"
+        },
+        {
+          "id": "ts342974",
+          "title": "万神殿",
+          "englishTitle": "Pantheon",
+          "originalTitle": "Pantheon"
+        },
+        {
+          "id": "ts57814",
+          "title": "狂赌之渊",
+          "englishTitle": "Kakegurui",
+          "originalTitle": "賭ケグルイ"
+        }
+      ],
+      "total": 85,
+      "withEnglish": 85
+    },
+    {
+      "query": "ฉลาดเกมส์โกง",
+      "top": [
+        {
+          "id": "tm320255",
+          "title": "天才枪手",
+          "englishTitle": "Bad Genius",
+          "originalTitle": "ฉลาดเกมส์โกง"
+        },
+        {
+          "id": "ts251861",
+          "title": "天才枪手",
+          "englishTitle": "Bad Genius: The Series",
+          "originalTitle": "ฉลาดเกมส์โกง เดอะซีรีส์"
+        }
+      ],
+      "total": 2,
+      "withEnglish": 2
+    },
+    {
+      "query": "千と千尋の神隠し",
+      "top": [
+        {
+          "id": "tm48297",
+          "title": "千与千寻",
+          "englishTitle": "Spirited Away",
+          "originalTitle": "千と千尋の神隠し"
+        },
+        {
+          "id": "ts378785",
+          "title": "怪异与少女与神隐",
+          "englishTitle": "Mysterious Disappearances",
+          "originalTitle": "怪異と乙女と神隠し"
+        },
+        {
+          "id": "tm1306419",
+          "title": "千与千寻（舞台剧）",
+          "englishTitle": "Sen to Chihiro no kamikakushi: Butai",
+          "originalTitle": "Sen to Chihiro no kamikakushi: Butai"
+        },
+        {
+          "id": "ts522861",
+          "title": "乱世千金倪亚·利斯顿转生为娇弱千金的弑神武人华丽无双录",
+          "englishTitle": "Nia Liston: The Merciless Maiden",
+          "originalTitle": "凶乱令嬢ニア‧リストン 病弱令嬢に転生した神殺しの武人の華麗なる無双録"
+        },
+        {
+          "id": "ts457197",
+          "title": "弹珠汽水瓶里的千岁同学",
+          "englishTitle": "Chitose Is in the Ramune Bottle",
+          "originalTitle": "千歳くんはラムネ瓶のなか"
+        }
+      ],
+      "total": 52,
+      "withEnglish": 49
+    },
+    {
+      "query": "今際の国のアリス",
+      "top": [
+        {
+          "id": "ts219660",
+          "title": "今際之國的闖關者",
+          "englishTitle": "Alice in Borderland",
+          "originalTitle": "Imawa no Kuni no Arisu"
+        },
+        {
+          "id": "ts226373",
+          "title": "忧国的莫里亚蒂",
+          "englishTitle": "Moriarty the Patriot",
+          "originalTitle": "憂国のモリアーティ"
+        },
+        {
+          "id": "ts57319",
+          "title": "弥留之国的爱丽丝",
+          "englishTitle": "Alice in Borderland",
+          "originalTitle": "今際の国のアリス"
+        },
+        {
+          "id": "ts131317",
+          "title": "翻盤特工隊",
+          "englishTitle": "Slow Horses",
+          "originalTitle": "Slow Horses"
+        },
+        {
+          "id": "ts469713",
+          "title": "疯狂美食店：美食家朋友的美食店",
+          "englishTitle": "K-foodie meets J-foodie",
+          "originalTitle": "미친맛집: 미식가 친구의 맛집"
+        }
+      ],
+      "total": 80,
+      "withEnglish": 79
+    }
+  ],
+  "series": [
+    {
+      "id": "tm144139",
+      "localTitle": "赌神",
+      "englishTitle": "God of Gamblers",
+      "originalTitle": "賭神",
+      "source": "JustWatch English title"
+    },
+    {
+      "id": "tm113120",
+      "localTitle": "赌神2",
+      "englishTitle": "God of Gamblers' Return",
+      "originalTitle": "賭神2",
+      "source": "JustWatch English title"
+    },
+    {
+      "id": "tm104672",
+      "localTitle": "赌神3之少年赌神",
+      "englishTitle": "God of Gamblers 3: The Early Stage",
+      "originalTitle": "賭神3之少年賭神",
+      "source": "JustWatch English title"
+    }
+  ]
+}

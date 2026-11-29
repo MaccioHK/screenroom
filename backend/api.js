@@ -1,6 +1,7 @@
 import {GENRES,matchesGenre} from './filters.js';
+import {ENGLISH_NODE_FIELD,englishTitleFields} from './titles.js';
 export const PROVIDERS={all:null,Netflix:['nfx'],'Prime Video':['prv','amp'],'Disney+':['dnp']};
-const fields=`id objectType content(country:$country,language:zh) {title originalTitle originalReleaseYear posterUrl shortDescription fullPath ageCertification genres {shortName} scoring {imdbScore imdbVotes tmdbScore} externalIds {imdbId}} offers(country:$country,platform:WEB) {standardWebURL monetizationType package {clearName shortName}}`;
+const fields=`id objectType ${ENGLISH_NODE_FIELD} content(country:$country,language:zh) {title originalTitle originalReleaseYear posterUrl shortDescription fullPath ageCertification genres {shortName} scoring {imdbScore imdbVotes tmdbScore} externalIds {imdbId}} offers(country:$country,platform:WEB) {standardWebURL monetizationType package {clearName shortName}}`;
 export const CATALOG_QUERY=`query Catalogue($country:Country!,$movie:TitleFilter!,$show:TitleFilter!){
  movies:popularTitles(country:$country,first:100,sortBy:POPULAR,filter:$movie){edges{node{${fields}}}}
  shows:popularTitles(country:$country,first:100,sortBy:POPULAR,filter:$show){edges{node{${fields}}}}
@@ -21,7 +22,7 @@ export function normalize(node,country){
  const s=c.scoring||{},ratings={};const imdb=score(s.imdbScore),tmdb=score(s.tmdbScore),imdbId=c.externalIds?.imdbId;
  if(imdb!==null)ratings.IMDb={score:imdb,votes:Number.isInteger(s.imdbVotes)&&s.imdbVotes>0?s.imdbVotes:null,url:typeof imdbId==='string'&&/^tt\d+$/.test(imdbId)?'https://www.imdb.com/title/'+imdbId+'/':null};
  if(tmdb!==null)ratings.TMDB={score:tmdb};
- return {id:node.id,title:c.title||c.originalTitle||'未命名作品',en:c.originalTitle||'',year:c.originalReleaseYear||null,type:node.objectType==='MOVIE'?'movie':'drama',poster:c.posterUrl?'https://images.justwatch.com'+c.posterUrl.replace('{profile}','s332').replace('{format}','webp'):null,desc:c.shortDescription||'目前沒有簡介。',sourceURL:typeof c.fullPath==='string'&&c.fullPath.startsWith('/')?'https://www.justwatch.com'+c.fullPath:'https://www.justwatch.com/',offers,country,genres:(c.genres||[]).map(g=>g.shortName).filter(g=>typeof g==='string'),ageCertification:c.ageCertification||null,ratings};
+ return {id:node.id,...englishTitleFields(node.english?.title),originalTitle:c.originalTitle||null,title:c.title||c.originalTitle||'未命名作品',en:c.originalTitle||'',year:c.originalReleaseYear||null,type:node.objectType==='MOVIE'?'movie':'drama',poster:c.posterUrl?'https://images.justwatch.com'+c.posterUrl.replace('{profile}','s332').replace('{format}','webp'):null,desc:c.shortDescription||'目前沒有簡介。',sourceURL:typeof c.fullPath==='string'&&c.fullPath.startsWith('/')?'https://www.justwatch.com'+c.fullPath:'https://www.justwatch.com/',offers,country,genres:(c.genres||[]).map(g=>g.shortName).filter(g=>typeof g==='string'),ageCertification:c.ageCertification||null,ratings};
 }
 export async function fetchCatalogue(params,fetcher=fetch){
  const {country,provider,q,genre='all'}=params;

@@ -1,7 +1,8 @@
 import {normalize} from './api.js';
+import {ENGLISH_NODE_FIELD} from './titles.js';
 import {MARKETS} from './markets.js';
-const SEARCH_FIELDS=`id objectType content(country:TW,language:zh){title originalTitle originalReleaseYear posterUrl shortDescription fullPath ageCertification genres{shortName} scoring{imdbScore imdbVotes tmdbScore} externalIds{imdbId}}`;
-export const SEARCH_MARKETS=['TW','US','JP','HK'];
+const SEARCH_FIELDS=`id objectType ${ENGLISH_NODE_FIELD} content(country:TW,language:zh){title originalTitle originalReleaseYear posterUrl shortDescription fullPath ageCertification genres{shortName} scoring{imdbScore imdbVotes tmdbScore} externalIds{imdbId}}`;
+export const SEARCH_MARKETS=['TW','US','JP','HK','TH','KR'];
 export function searchQuery(q){
  const markets=q?SEARCH_MARKETS:['TW','US','JP','KR','TH','HK'];
  const queries=markets.flatMap((country,i)=>[`p${i}:popularTitles(country:${country},first:${q?30:40},sortBy:POPULAR,filter:$filter){edges{node{${SEARCH_FIELDS}}}}`,...(!q?[`t${i}:popularTitles(country:${country},first:10,sortBy:TRENDING,filter:$filter){edges{node{${SEARCH_FIELDS}}}}`]:[])]);

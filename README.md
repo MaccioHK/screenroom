@@ -110,4 +110,13 @@ Each source has its own loading, error, empty and retry states. A slow/failed Se
 
 Ordinary name results initially show 12 cards with an explicit full count and Show more control, so the Series group stays reachable on iPhone. Jump links scroll to either visible group; they do not switch search modes. Lucky draws remain capped at 60 per group. No-match Series states link to the already available name results rather than asking for a separate search.
 
-This release is frontend-only and uses the existing public API without changing its deployment or source coverage. Verification includes asynchronous state/race/failure tests and live API-driven app-controller checks; it does not constitute an iPhone Safari browser test.
+The unified result layout shares the public API; language metadata is provided by the current backend. Verification includes asynchronous state/race/failure tests and live API-driven app-controller checks; it does not constitute an iPhone Safari browser test.
+
+
+## Multilingual input and English display titles
+
+Search accepts Unicode text without requiring a language selector. Name discovery uses TW/US/JP/HK/TH/KR reference indexes. Series identity lookup detects Thai, kana, Hangul and several other scripts and includes native Wikidata search languages with an English fallback; Han-only input checks Chinese, Japanese and English. Retrieved labels/aliases include Japanese, Thai and Korean alongside English and Chinese. Source coverage and aliases can still be incomplete; this is not a guarantee of every language or title.
+
+`englishTitle` is now distinct from `originalTitle`. The API requests JustWatch's English (US/en) title on the exact same node and marks it with `englishTitleStatus` and `englishTitleSource`. The legacy `en` field remains compatible with original-title retrieval and is no longer used as the English display field. Series members can use a sourced Wikidata English label while unresolved, or retain it if exact-ID streaming metadata lacks English. Native-script original names are never relabelled as English, and missing English metadata is explicitly shown rather than invented. English-locale Latin release titles, including accented/romanized titles, and numeric titles are accepted.
+
+Both result groups, same-name choices and detail views show the English line. Detail pages offer Copy English Title with a selectable-text fallback if the browser refuses clipboard access. Old saved canonical titles fetch English metadata by exact ID using `GET /api/titles/english?ids=tm144139,ts219660` (1–8 unique canonical IDs); unknown/mismatched IDs, missing labels and failed requests remain distinct. Enrichment preserves saved status, updates only title-language metadata, and does not reopen a stale detail or change country availability. Existing valid English metadata is retained when a later source response lacks it.
