@@ -79,6 +79,13 @@ API routes: `/api/series?q=Terminator`, `/api/series/members?id=Q620588&page=0`,
 
 ### Sequel chains without a franchise entity
 
-When no explicit media-franchise/film-series root is found, Series mode follows current Wikidata `P155` (follows) and `P156` (followed by) claims in both directions, including inverse claims. Every endpoint must be an eligible film/TV work; text similarity, shared actors, `P144` adaptations, games and deprecated claims cannot bridge the graph. Connected components with at least two verified works are offered as **前後作系列**, distinct from a full franchise/universe. Any instalment can be the search entry point. The earliest known release anchors the resulting option.
+When no explicit media-franchise/film-series root is found, Series mode follows current Wikidata `P155` (follows) and `P156` (followed by) claims in both directions, including inverse claims. Every endpoint must be an eligible film/TV work; text similarity, shared actors, general film-to-film `P144` adaptations, games and deprecated claims cannot bridge the graph. Connected components with at least two verified works are offered as **前後作系列**, distinct from a full franchise/universe. Any instalment can be the search entry point. The earliest known release anchors the resulting option.
 
 This is a general graph fallback, not a hardcoded 逃學威龍 list. It covers its three films (1991/1992/1993) using the source's actual sequel links despite the lack of a separate franchise entity. Streaming metadata still requires exact external IDs; unresolved members are retained. Traversal is bounded to 8 rounds, 100 inspected entities and 50 inverse hits per round, reports partial coverage on any limit, and never claims that a sequel chain exhausts all franchise spin-offs. Successful complete components are cached in bounded memory for 15 minutes.
+
+
+### TV spin-offs and reunion specials
+
+For TV works without a franchise entity, the relationship graph also accepts current `P4969` (derivative work) links from a verified TV series to an eligible film/TV work. A `P144` (based on) link is accepted only from an explicitly typed TV special (`Q1261214`) back to a verified TV series. Ordinary film adaptations, topical `P921` links and shared casts cannot create these edges. Both direct and inverse claims are discovered and then revalidated against the actual entities. These connected groups are labelled **相關影視作品**, distinct from sequel-only groups.
+
+Friends resolves to Friends (1994), Joey (2004) and Friends: The Reunion (2021) through its real derivative-work and sequel claims. The reunion is marked **電視特備節目**, while its movie-type JustWatch identity and country-offer lookup remain intact. ALL displays both series and specials; the upstream movie index may put the special under Movie rather than Drama, which the UI explains. Unknown streaming metadata never removes a verified special. No Friends-specific membership list or name-matching exception is used.

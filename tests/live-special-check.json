@@ -1,0 +1,115 @@
+{
+  "checkedOn": "2026-11-29",
+  "query": "Friends",
+  "candidate": {
+    "id": "Q79784",
+    "title": "六人行 · 相關影視作品",
+    "originalTitle": "Friends",
+    "description": "已核實 3 部影視作品的前後作、衍生劇／特備節目關係；不是獨立影視宇宙項目。",
+    "kind": "related-works",
+    "sourceUrl": "https://www.wikidata.org/wiki/Q79784"
+  },
+  "partial": false,
+  "members": [
+    {
+      "wikidataId": "Q79784",
+      "title": "Friends",
+      "year": 1994,
+      "justwatchId": "ts21698",
+      "metadataStatus": "matched",
+      "special": false,
+      "evidence": [
+        {
+          "property": "P156",
+          "target": "Q319817",
+          "edgeFrom": "Q79784",
+          "edgeTo": "Q319817",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q79784#P156"
+        },
+        {
+          "property": "P4969",
+          "target": "Q106639064",
+          "edgeFrom": "Q79784",
+          "edgeTo": "Q106639064",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q79784#P4969"
+        },
+        {
+          "property": "P4969",
+          "target": "Q319817",
+          "edgeFrom": "Q79784",
+          "edgeTo": "Q319817",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q79784#P4969"
+        },
+        {
+          "property": "P155",
+          "target": "Q79784",
+          "edgeFrom": "Q319817",
+          "edgeTo": "Q79784",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q319817#P155"
+        },
+        {
+          "property": "P144",
+          "target": "Q79784",
+          "edgeFrom": "Q106639064",
+          "edgeTo": "Q79784",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q106639064#P144"
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q319817",
+      "title": "Joey",
+      "year": 2004,
+      "justwatchId": "ts22340",
+      "metadataStatus": "matched",
+      "special": false,
+      "evidence": [
+        {
+          "property": "P156",
+          "target": "Q319817",
+          "edgeFrom": "Q79784",
+          "edgeTo": "Q319817",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q79784#P156"
+        },
+        {
+          "property": "P4969",
+          "target": "Q319817",
+          "edgeFrom": "Q79784",
+          "edgeTo": "Q319817",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q79784#P4969"
+        },
+        {
+          "property": "P155",
+          "target": "Q79784",
+          "edgeFrom": "Q319817",
+          "edgeTo": "Q79784",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q319817#P155"
+        }
+      ]
+    },
+    {
+      "wikidataId": "Q106639064",
+      "title": "Friends: The Reunion",
+      "year": 2021,
+      "justwatchId": "tm1042385",
+      "metadataStatus": "matched",
+      "special": true,
+      "evidence": [
+        {
+          "property": "P4969",
+          "target": "Q106639064",
+          "edgeFrom": "Q79784",
+          "edgeTo": "Q106639064",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q79784#P4969"
+        },
+        {
+          "property": "P144",
+          "target": "Q79784",
+          "edgeFrom": "Q106639064",
+          "edgeTo": "Q79784",
+          "sourceUrl": "https://www.wikidata.org/wiki/Q106639064#P144"
+        }
+      ]
+    }
+  ]
+}
