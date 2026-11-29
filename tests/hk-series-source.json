@@ -1,0 +1,1858 @@
+{
+  "checkedOn": "2026-11-29",
+  "note": "Public source snapshot. Source-cited relationship corrections are maintained separately and are not Wikidata claims.",
+  "entities": {
+    "Q629847": {
+      "id": "Q629847",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "God of Gamblers"
+        },
+        "zh": {
+          "language": "zh",
+          "value": "賭神"
+        }
+      },
+      "aliases": {},
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "1989 film by Wong Jing"
+        },
+        "zh": {
+          "language": "zh",
+          "value": "香港電影"
+        },
+        "zh-hant": {
+          "language": "zh-hant",
+          "value": "1989年香港電影"
+        }
+      },
+      "claims": {
+        "P345": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P345",
+              "hash": "30db7b5875171597ad4a1b6faa1ef849683307af",
+              "datavalue": {
+                "value": "tt0097244",
+                "type": "string"
+              },
+              "datatype": "external-id"
+            }
+          }
+        ],
+        "P31": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "fa41184cb03f49f0edfbf2fc4f9d33e35afecaea",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 11424,
+                  "id": "Q11424"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ],
+        "P577": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "096582b3b278881f13cc2349bc0f79cc98f3171a",
+              "datavalue": {
+                "value": {
+                  "time": "+1989-12-14T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "fcb40242603c1dd60472da40b350861d45d149a4",
+              "datavalue": {
+                "value": {
+                  "time": "+1989-12-23T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "98e4b82737f9af9b62bf9fc85e2c5ea917938cf5",
+              "datavalue": {
+                "value": {
+                  "time": "+1990-10-20T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          }
+        ],
+        "P495": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P495",
+              "hash": "fc89b69ac23a75a425eb0fb0a3df09c8d9f99a5a",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 8646,
+                  "id": "Q8646"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ],
+        "P4947": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P4947",
+              "hash": "88e44c3bf40485450fbc7b5a377c3ae1a367b24b",
+              "datavalue": {
+                "value": "16269",
+                "type": "string"
+              },
+              "datatype": "external-id"
+            }
+          }
+        ]
+      }
+    },
+    "Q702437": {
+      "id": "Q702437",
+      "labels": {
+        "zh-hant": {
+          "language": "zh-hant",
+          "value": "賭神2"
+        },
+        "en": {
+          "language": "en",
+          "value": "God of Gamblers Returns"
+        },
+        "zh": {
+          "language": "zh",
+          "value": "賭神2"
+        }
+      },
+      "aliases": {},
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "1994 film by Wong Jing"
+        }
+      },
+      "claims": {
+        "P345": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P345",
+              "hash": "581ca5fd0a36914218587f3a3274f6a0c4e6c774",
+              "datavalue": {
+                "value": "tt0109683",
+                "type": "string"
+              },
+              "datatype": "external-id"
+            }
+          }
+        ],
+        "P31": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "fa41184cb03f49f0edfbf2fc4f9d33e35afecaea",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 11424,
+                  "id": "Q11424"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ],
+        "P577": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "adb2554760ccc4c82f4c03d71b12294e6505887f",
+              "datavalue": {
+                "value": {
+                  "time": "+1994-12-15T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "8e31603375772241532114426699540fc9f2e9a2",
+              "datavalue": {
+                "value": {
+                  "time": "+1994-12-17T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "c248174dbb632ed1c3aa6b437285a62f2a606c95",
+              "datavalue": {
+                "value": {
+                  "time": "+1994-12-24T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "efebf38a325954c2a316815c674345a072f4aa59",
+              "datavalue": {
+                "value": {
+                  "time": "+1995-03-04T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          }
+        ],
+        "P495": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P495",
+              "hash": "fc89b69ac23a75a425eb0fb0a3df09c8d9f99a5a",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 8646,
+                  "id": "Q8646"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ],
+        "P4947": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P4947",
+              "hash": "7b14a1547aa863e768bc0e089e8779f06a0820ec",
+              "datavalue": {
+                "value": "19503",
+                "type": "string"
+              },
+              "datatype": "external-id"
+            }
+          }
+        ]
+      }
+    },
+    "Q4911765": {
+      "id": "Q4911765",
+      "labels": {
+        "zh-hant": {
+          "language": "zh-hant",
+          "value": "賭神3之少年賭神"
+        },
+        "en": {
+          "language": "en",
+          "value": "God of Gamblers 3: The Early Stage"
+        },
+        "zh": {
+          "language": "zh",
+          "value": "賭神3之少年賭神"
+        }
+      },
+      "aliases": {},
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "1997 film by Wong Jing"
+        }
+      },
+      "claims": {
+        "P345": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P345",
+              "hash": "9d8d4fc7511392d4439efb6810de6d337805e8c2",
+              "datavalue": {
+                "value": "tt0119513",
+                "type": "string"
+              },
+              "datatype": "external-id"
+            }
+          }
+        ],
+        "P31": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "fa41184cb03f49f0edfbf2fc4f9d33e35afecaea",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 11424,
+                  "id": "Q11424"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ],
+        "P577": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "5697f06f3623ef2804f1bfe904dbe6e0f4519e4c",
+              "datavalue": {
+                "value": {
+                  "time": "+1997-01-01T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 9,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          }
+        ],
+        "P495": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P495",
+              "hash": "fc89b69ac23a75a425eb0fb0a3df09c8d9f99a5a",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 8646,
+                  "id": "Q8646"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ],
+        "P4947": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P4947",
+              "hash": "ef2b43b4f28ab83c73cab74628cc9b0b58847e30",
+              "datavalue": {
+                "value": "57661",
+                "type": "string"
+              },
+              "datatype": "external-id"
+            }
+          }
+        ]
+      }
+    },
+    "Q3109670": {
+      "id": "Q3109670",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "God of Gamblers II"
+        },
+        "zh": {
+          "language": "zh",
+          "value": "赌侠"
+        }
+      },
+      "aliases": {
+        "zh": [
+          {
+            "language": "zh",
+            "value": "賭俠"
+          }
+        ]
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "1990 film by Wong Jing"
+        }
+      },
+      "claims": {
+        "P31": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "fa41184cb03f49f0edfbf2fc4f9d33e35afecaea",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 11424,
+                  "id": "Q11424"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ],
+        "P345": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P345",
+              "hash": "9dcc62354571acbc129ea7c203c3ddbb49132391",
+              "datavalue": {
+                "value": "tt0101763",
+                "type": "string"
+              },
+              "datatype": "external-id"
+            }
+          }
+        ],
+        "P577": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "b62a823fab4013ce6390fb84fb6465528ca6fca6",
+              "datavalue": {
+                "value": {
+                  "time": "+1990-01-01T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 9,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          }
+        ],
+        "P495": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P495",
+              "hash": "fc89b69ac23a75a425eb0fb0a3df09c8d9f99a5a",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 8646,
+                  "id": "Q8646"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ],
+        "P4947": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P4947",
+              "hash": "c92dfa6419cebfb3b630141e8d0f14de698d74b5",
+              "datavalue": {
+                "value": "57663",
+                "type": "string"
+              },
+              "datatype": "external-id"
+            }
+          }
+        ]
+      }
+    },
+    "Q4088982": {
+      "id": "Q4088982",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "God of Gamblers III: Back to Shanghai"
+        },
+        "zh": {
+          "language": "zh",
+          "value": "赌侠2之上海滩赌圣"
+        }
+      },
+      "aliases": {
+        "zh": [
+          {
+            "language": "zh",
+            "value": "賭俠2之上海灘賭聖"
+          },
+          {
+            "language": "zh",
+            "value": "賭俠２之上海灘賭聖"
+          },
+          {
+            "language": "zh",
+            "value": "上海滩赌圣"
+          },
+          {
+            "language": "zh",
+            "value": "賭俠II之上海灘賭聖"
+          },
+          {
+            "language": "zh",
+            "value": "賭俠II上海灘賭聖"
+          },
+          {
+            "language": "zh",
+            "value": "赌侠2"
+          }
+        ]
+      },
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "1991 film by Wong Jing"
+        },
+        "zh": {
+          "language": "zh",
+          "value": "1991年电影"
+        }
+      },
+      "claims": {
+        "P345": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P345",
+              "hash": "e1f2867f1978747dd3171973a7afed6789abc11f",
+              "datavalue": {
+                "value": "tt0101783",
+                "type": "string"
+              },
+              "datatype": "external-id"
+            }
+          }
+        ],
+        "P31": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "fa41184cb03f49f0edfbf2fc4f9d33e35afecaea",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 11424,
+                  "id": "Q11424"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ],
+        "P577": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "60a408382a7e460d859c8f237729c131ab70b81c",
+              "datavalue": {
+                "value": {
+                  "time": "+1991-01-01T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 9,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          }
+        ],
+        "P495": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P495",
+              "hash": "fc89b69ac23a75a425eb0fb0a3df09c8d9f99a5a",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 8646,
+                  "id": "Q8646"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ],
+        "P4947": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P4947",
+              "hash": "070c40865956c7616246e4f2247e88717ebfb54f",
+              "datavalue": {
+                "value": "53658",
+                "type": "string"
+              },
+              "datatype": "external-id"
+            }
+          }
+        ]
+      }
+    },
+    "Q766263": {
+      "id": "Q766263",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Chungking Express"
+        },
+        "zh": {
+          "language": "zh",
+          "value": "重慶森林"
+        },
+        "zh-hant": {
+          "language": "zh-hant",
+          "value": "重慶森林"
+        }
+      },
+      "aliases": {},
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "1994 film directed by Wong Kar-Wai"
+        },
+        "zh": {
+          "language": "zh",
+          "value": "1994年香港電影"
+        },
+        "zh-hant": {
+          "language": "zh-hant",
+          "value": "1994年香港電影"
+        }
+      },
+      "claims": {
+        "P495": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P495",
+              "hash": "fc89b69ac23a75a425eb0fb0a3df09c8d9f99a5a",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 8646,
+                  "id": "Q8646"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ],
+        "P577": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "035ca35b47a00d8ef3f41a5f3c564541e2ed4d91",
+              "datavalue": {
+                "value": {
+                  "time": "+1994-07-14T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "7d9e0644037ef3fe2f93b51cf6f1ef25f91a1c83",
+              "datavalue": {
+                "value": {
+                  "time": "+1995-03-22T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "3d5f4025ae2488169d6735dbc329e216540b4350",
+              "datavalue": {
+                "value": {
+                  "time": "+1995-07-15T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "29f1c938c7aab7a809ee077eb92f0fc3f89ba0d8",
+              "datavalue": {
+                "value": {
+                  "time": "+1995-09-02T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "be61c510497a3925e481b846e1fc05a619a05d03",
+              "datavalue": {
+                "value": {
+                  "time": "+1995-09-15T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "c6f788fcbb33edf4635a16170dfa99bcd6cee3fe",
+              "datavalue": {
+                "value": {
+                  "time": "+1995-10-05T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "709807a13ffbf912c2a234895fca7c02cec75fa1",
+              "datavalue": {
+                "value": {
+                  "time": "+1995-11-17T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "24f3db3409ba0ae1aea3e20216d570ebf782bce8",
+              "datavalue": {
+                "value": {
+                  "time": "+1995-11-24T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "3a5a671b8e02aca9ac6b6e4fefa78d75397d58f0",
+              "datavalue": {
+                "value": {
+                  "time": "+1995-12-07T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "e14ab3e1967e188ad16d1153337df35574a0f525",
+              "datavalue": {
+                "value": {
+                  "time": "+1995-12-26T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "625e713eb657f2f5f0b49cbbb1b76bed5f83d5a8",
+              "datavalue": {
+                "value": {
+                  "time": "+1996-01-19T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "00f1a4b5a7ec0866df91bb5beac9037eb7dbd78b",
+              "datavalue": {
+                "value": {
+                  "time": "+1996-03-08T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "d271035562ea2866d773755431bf33eacfbbcb2b",
+              "datavalue": {
+                "value": {
+                  "time": "+1996-03-15T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "a137dc8620d0d2ff355bc5a6ef1f962fc403bfc3",
+              "datavalue": {
+                "value": {
+                  "time": "+1996-03-28T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "8668c16669f243608967fdba6eb730adf9808db2",
+              "datavalue": {
+                "value": {
+                  "time": "+1996-03-29T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "b9bf22b9e71b0308a466fb002756f2d8a8fb398c",
+              "datavalue": {
+                "value": {
+                  "time": "+1996-04-12T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "9abcfc86d88177e60eb45a54569ce6de9f28b312",
+              "datavalue": {
+                "value": {
+                  "time": "+1996-04-26T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "016f21bf85a0b7823d2fdfa3a620eb8c8280a1bc",
+              "datavalue": {
+                "value": {
+                  "time": "+1996-05-17T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "a92cd4aa2b363bda4715fd16758a5a269d9d164d",
+              "datavalue": {
+                "value": {
+                  "time": "+1996-06-06T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "49d69b8554a8d8c25884766cebdf9f7c2bf8f441",
+              "datavalue": {
+                "value": {
+                  "time": "+1996-06-27T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "07f98f5b592763cd655eca81dd6900917f88b06f",
+              "datavalue": {
+                "value": {
+                  "time": "+1999-05-07T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          }
+        ],
+        "P345": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P345",
+              "hash": "d17522e6f85260d89c07d907658c89991603e2e4",
+              "datavalue": {
+                "value": "tt0109424",
+                "type": "string"
+              },
+              "datatype": "external-id"
+            }
+          }
+        ],
+        "P31": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "fa41184cb03f49f0edfbf2fc4f9d33e35afecaea",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 11424,
+                  "id": "Q11424"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ],
+        "P4947": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P4947",
+              "hash": "049148c3bb5dc4b5bd2652f4b2eba3fea4033d34",
+              "datavalue": {
+                "value": "11104",
+                "type": "string"
+              },
+              "datatype": "external-id"
+            }
+          }
+        ]
+      }
+    },
+    "Q1353408": {
+      "id": "Q1353408",
+      "labels": {
+        "zh-hant": {
+          "language": "zh-hant",
+          "value": "墮落天使"
+        },
+        "en": {
+          "language": "en",
+          "value": "Fallen Angels"
+        },
+        "zh": {
+          "language": "zh",
+          "value": "墮落天使"
+        }
+      },
+      "aliases": {},
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "1995 film by Wong Kar-wai"
+        },
+        "zh-hant": {
+          "language": "zh-hant",
+          "value": "1995年香港電影"
+        }
+      },
+      "claims": {
+        "P577": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "a6f9126c797efda2f8f78300e44d231df6828e8e",
+              "datavalue": {
+                "value": {
+                  "time": "+1995-01-01T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 9,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "2f9c41071350c46b58bd97742a846f386b83ca8d",
+              "datavalue": {
+                "value": {
+                  "time": "+1997-01-09T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "152a63e411d3d393057e2244762161d18dea8818",
+              "datavalue": {
+                "value": {
+                  "time": "+1995-09-06T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "b778a267ab89a7c84c2e9b9e9d30afbb20dc246e",
+              "datavalue": {
+                "value": {
+                  "time": "+1995-12-23T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "386cb9cffccbc00b1a2dd7f9ebaee11ae32dede8",
+              "datavalue": {
+                "value": {
+                  "time": "+1998-01-30T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          }
+        ],
+        "P31": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "fa41184cb03f49f0edfbf2fc4f9d33e35afecaea",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 11424,
+                  "id": "Q11424"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ],
+        "P345": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P345",
+              "hash": "6d21e00085845276cc34d4e9e34040e99df5e375",
+              "datavalue": {
+                "value": "tt0112913",
+                "type": "string"
+              },
+              "datatype": "external-id"
+            }
+          }
+        ],
+        "P495": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P495",
+              "hash": "fc89b69ac23a75a425eb0fb0a3df09c8d9f99a5a",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 8646,
+                  "id": "Q8646"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ],
+        "P4947": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P4947",
+              "hash": "b1dbfa98f60c762a4ed01e55ad704f791d63bb14",
+              "datavalue": {
+                "value": "11220",
+                "type": "string"
+              },
+              "datatype": "external-id"
+            }
+          }
+        ]
+      }
+    },
+    "Q16635665": {
+      "id": "Q16635665",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Fallen"
+        },
+        "zh": {
+          "language": "zh",
+          "value": "墮落天使"
+        }
+      },
+      "aliases": {},
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "2016 film by Scott Hicks"
+        }
+      },
+      "claims": {
+        "P31": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "fa41184cb03f49f0edfbf2fc4f9d33e35afecaea",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 11424,
+                  "id": "Q11424"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ],
+        "P577": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "884bdc4d0684419849d28a42c835ae0ddc5bc051",
+              "datavalue": {
+                "value": {
+                  "time": "+2016-00-00T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 9,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          },
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P577",
+              "hash": "07cc0dc614aaba5bd3977ee21189640fc3e9c439",
+              "datavalue": {
+                "value": {
+                  "time": "+2017-07-13T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          }
+        ],
+        "P345": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P345",
+              "hash": "17526b5bdd6c4b6592e8836e2524527bfd95a584",
+              "datavalue": {
+                "value": "tt1564777",
+                "type": "string"
+              },
+              "datatype": "external-id"
+            }
+          }
+        ],
+        "P495": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P495",
+              "hash": "7f985e15819b74ed189d022e004890e66d2ae42e",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 30,
+                  "id": "Q30"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ],
+        "P4947": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P4947",
+              "hash": "aa982ff4dccb619a5e7a10477bd9f91c4d00ae2d",
+              "datavalue": {
+                "value": "283378",
+                "type": "string"
+              },
+              "datatype": "external-id"
+            }
+          }
+        ],
+        "P144": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P144",
+              "hash": "3d25b4bdb95442a7d8b5dbb5888852c621aca858",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 2452425,
+                  "id": "Q2452425"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ]
+      }
+    },
+    "Q16190548": {
+      "id": "Q16190548",
+      "labels": {
+        "zh-hant": {
+          "language": "zh-hant",
+          "value": "墮落天使"
+        },
+        "zh": {
+          "language": "zh",
+          "value": "Jazz"
+        },
+        "en": {
+          "language": "en",
+          "value": "Jazz"
+        }
+      },
+      "aliases": {},
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "television series"
+        }
+      },
+      "claims": {
+        "P31": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "40a93c25a36e6a07478de6eca4ba68f5b9aaa85f",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 5398426,
+                  "id": "Q5398426"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ],
+        "P580": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P580",
+              "hash": "2c22e5190fb1ec214ec5daf9b6f3a4cca379de43",
+              "datavalue": {
+                "value": {
+                  "time": "+1995-09-06T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          }
+        ],
+        "P155": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P155",
+              "hash": "caa3baec9e983cf010cfdd3c787493f365a69234",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 12604297,
+                  "id": "Q12604297"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ],
+        "P156": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P156",
+              "hash": "f74e339665cfe93c9fc7937febc3e6f38a13d766",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 12624611,
+                  "id": "Q12624611"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ],
+        "P495": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P495",
+              "hash": "c0a3edda06eb357cb4e7b36d4589111f68794325",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 884,
+                  "id": "Q884"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ]
+      }
+    },
+    "Q2364157": {
+      "id": "Q2364157",
+      "labels": {
+        "en": {
+          "language": "en",
+          "value": "Fallen Angels"
+        },
+        "zh": {
+          "language": "zh",
+          "value": "墮落天使"
+        },
+        "zh-hant": {
+          "language": "zh-hant",
+          "value": "墮落天使"
+        }
+      },
+      "aliases": {},
+      "descriptions": {
+        "en": {
+          "language": "en",
+          "value": "US TV series"
+        },
+        "zh-hant": {
+          "language": "zh-hant",
+          "value": "1993年的電視節目"
+        }
+      },
+      "claims": {
+        "P31": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P31",
+              "hash": "40a93c25a36e6a07478de6eca4ba68f5b9aaa85f",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 5398426,
+                  "id": "Q5398426"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ],
+        "P345": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P345",
+              "hash": "e08c212746953da45b30d5299f288b07b7cd4999",
+              "datavalue": {
+                "value": "tt0105994",
+                "type": "string"
+              },
+              "datatype": "external-id"
+            }
+          }
+        ],
+        "P495": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P495",
+              "hash": "7f985e15819b74ed189d022e004890e66d2ae42e",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 30,
+                  "id": "Q30"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ],
+        "P580": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P580",
+              "hash": "5da7cb2b99274833750b08ed397715971135e6ee",
+              "datavalue": {
+                "value": {
+                  "time": "+1993-08-01T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          }
+        ],
+        "P4983": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P4983",
+              "hash": "fdf4fa15bd047fd826188e539a78d6103cab5be2",
+              "datavalue": {
+                "value": "4981",
+                "type": "string"
+              },
+              "datatype": "external-id"
+            }
+          }
+        ],
+        "P527": [
+          {
+            "rank": "normal",
+            "mainsnak": {
+              "snaktype": "value",
+              "property": "P527",
+              "hash": "58362b1d5b3e3a2fb226de4c21a036188c2ff805",
+              "datavalue": {
+                "value": {
+                  "entity-type": "item",
+                  "numeric-id": 133571633,
+                  "id": "Q133571633"
+                },
+                "type": "wikibase-entityid"
+              },
+              "datatype": "wikibase-item"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

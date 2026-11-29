@@ -51,7 +51,7 @@ test('An adaptation or shared cast with no sequel edge cannot create a Series op
 test('Cycles terminate, and distinct sequel components remain separate choices',async()=>{
  const a=film('Q940001','A',{P156:[{id:'Q940002'}]}),b=film('Q940002','B',{P155:[{id:a.id}],P156:[{id:a.id}]}),c=film('Q940003','C',{P156:[{id:'Q940004'}]}),d=film('Q940004','D');
  const result=await findSeries('two-series-fixture',mockSource(Object.fromEntries([a,b,c,d].map(e=>[e.id,e])),{queryIds:[a.id,c.id]}));
- assert.equal(result.candidates.length,2);assert.deepEqual(result.candidates.map(c=>c.id),[a.id,c.id]);
+ assert.equal(result.requiresTitleChoice,true);assert.deepEqual(result.titleChoices.map(c=>c.id),[a.id,c.id]);const graph=await seriesSequenceComponents([a,c],mockSource(Object.fromEntries([a,b,c,d].map(e=>[e.id,e]))));assert.equal(graph.components.length,2);assert.deepEqual(graph.components.map(g=>g.entities.map(e=>e.id)),[[a.id,b.id],[c.id,d.id]]);
 });
 test('Traversal bounds produce partial coverage instead of silently claiming a complete series',async()=>{
  const entities=Array.from({length:22},(_,i)=>film('Q'+(950001+i),'Film '+i,i<21?{P156:[{id:'Q'+(950002+i)}]}:{}));

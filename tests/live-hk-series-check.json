@@ -1,0 +1,349 @@
+{
+  "checkedOn": "2026-11-29",
+  "note": "Observed source results, not an exhaustive catalogue guarantee. Companion works are not formal sequels.",
+  "groups": {
+    "賭神": {
+      "root": {
+        "id": "Q629847",
+        "title": "賭神 · 相關影視作品",
+        "originalTitle": "God of Gamblers",
+        "kind": "related-works",
+        "sourceUrl": "https://www.wikidata.org/wiki/Q629847"
+      },
+      "partial": false,
+      "members": [
+        {
+          "wikidataId": "Q629847",
+          "justwatchId": "tm144139",
+          "title": "賭神",
+          "year": 1989,
+          "metadataStatus": "matched",
+          "role": "系列電影",
+          "evidence": [
+            {
+              "property": "source",
+              "target": "Q702437",
+              "edgeFrom": "Q629847",
+              "edgeTo": "Q702437",
+              "sourceUrl": "https://watch.plex.tv/movie/the-return-of-the-god-of-gamblers-1994",
+              "relation": "sequel",
+              "label": "Plex: God of Gamblers Return is the sequel to the original",
+              "sourceType": "programme-guide",
+              "checkedOn": "2026-11-29"
+            },
+            {
+              "property": "source",
+              "target": "Q4911765",
+              "edgeFrom": "Q629847",
+              "edgeTo": "Q4911765",
+              "sourceUrl": "https://www.tvguide.com/movies/god-of-gamblers-3-the-early-stage/2030133879/",
+              "relation": "prequel",
+              "label": "TV Guide: The Early Stage is the prequel to God of Gamblers",
+              "sourceType": "programme-guide",
+              "checkedOn": "2026-11-29"
+            },
+            {
+              "property": "source",
+              "target": "Q3109670",
+              "edgeFrom": "Q629847",
+              "edgeTo": "Q3109670",
+              "sourceUrl": "https://88-films.myshopify.com/products/god-of-gamblers-2",
+              "relation": "spin-off",
+              "label": "88 Films: Knife returns after his adventures in the first film",
+              "sourceType": "distributor",
+              "checkedOn": "2026-11-29"
+            }
+          ]
+        },
+        {
+          "wikidataId": "Q3109670",
+          "justwatchId": "tm151396",
+          "title": "賭俠",
+          "year": 1990,
+          "metadataStatus": "matched",
+          "role": "賭俠衍生電影",
+          "evidence": [
+            {
+              "property": "source",
+              "target": "Q3109670",
+              "edgeFrom": "Q629847",
+              "edgeTo": "Q3109670",
+              "sourceUrl": "https://88-films.myshopify.com/products/god-of-gamblers-2",
+              "relation": "spin-off",
+              "label": "88 Films: Knife returns after his adventures in the first film",
+              "sourceType": "distributor",
+              "checkedOn": "2026-11-29"
+            },
+            {
+              "property": "source",
+              "target": "Q4088982",
+              "edgeFrom": "Q3109670",
+              "edgeTo": "Q4088982",
+              "sourceUrl": "https://fareastfilms.com/review/god-of-gamblers-iii-back-to-shanghai/",
+              "relation": "sequel",
+              "label": "Far East Films: God of Gamblers III / 賭俠II上海灘賭聖",
+              "sourceType": "film-reference",
+              "checkedOn": "2026-11-29"
+            }
+          ]
+        },
+        {
+          "wikidataId": "Q4088982",
+          "justwatchId": "tm9135",
+          "title": "賭俠 III 之上海灘賭聖",
+          "year": 1991,
+          "metadataStatus": "matched",
+          "role": "賭俠衍生續集",
+          "evidence": [
+            {
+              "property": "source",
+              "target": "Q4088982",
+              "edgeFrom": "Q3109670",
+              "edgeTo": "Q4088982",
+              "sourceUrl": "https://fareastfilms.com/review/god-of-gamblers-iii-back-to-shanghai/",
+              "relation": "sequel",
+              "label": "Far East Films: God of Gamblers III / 賭俠II上海灘賭聖",
+              "sourceType": "film-reference",
+              "checkedOn": "2026-11-29"
+            }
+          ]
+        },
+        {
+          "wikidataId": "Q702437",
+          "justwatchId": "tm113120",
+          "title": "賭神2",
+          "year": 1994,
+          "metadataStatus": "matched",
+          "role": "正傳續集",
+          "evidence": [
+            {
+              "property": "source",
+              "target": "Q702437",
+              "edgeFrom": "Q629847",
+              "edgeTo": "Q702437",
+              "sourceUrl": "https://watch.plex.tv/movie/the-return-of-the-god-of-gamblers-1994",
+              "relation": "sequel",
+              "label": "Plex: God of Gamblers Return is the sequel to the original",
+              "sourceType": "programme-guide",
+              "checkedOn": "2026-11-29"
+            }
+          ]
+        },
+        {
+          "wikidataId": "Q4911765",
+          "justwatchId": "tm104672",
+          "title": "賭神3之少年賭神",
+          "year": 1996,
+          "metadataStatus": "matched",
+          "role": "前傳",
+          "evidence": [
+            {
+              "property": "source",
+              "target": "Q4911765",
+              "edgeFrom": "Q629847",
+              "edgeTo": "Q4911765",
+              "sourceUrl": "https://www.tvguide.com/movies/god-of-gamblers-3-the-early-stage/2030133879/",
+              "relation": "prequel",
+              "label": "TV Guide: The Early Stage is the prequel to God of Gamblers",
+              "sourceType": "programme-guide",
+              "checkedOn": "2026-11-29"
+            }
+          ]
+        }
+      ]
+    },
+    "重慶森林": {
+      "root": {
+        "id": "Q766263",
+        "title": "重慶森林 · 姊妹作／創作關係",
+        "originalTitle": "Chungking Express",
+        "kind": "companion-works",
+        "sourceUrl": "https://www.wikidata.org/wiki/Q766263"
+      },
+      "partial": false,
+      "members": [
+        {
+          "wikidataId": "Q766263",
+          "justwatchId": "tm112614",
+          "title": "重慶森林",
+          "year": 1994,
+          "metadataStatus": "matched",
+          "role": "姊妹作／創作關係（非正式續集）",
+          "evidence": [
+            {
+              "property": "source",
+              "target": "Q1353408",
+              "edgeFrom": "Q766263",
+              "edgeTo": "Q1353408",
+              "sourceUrl": "https://www.janusfilms.com/films/1742",
+              "relation": "companion",
+              "label": "Janus Films: Fallen Angels was originally conceived as a segment of Chungking Express",
+              "sourceType": "distributor",
+              "checkedOn": "2026-11-29"
+            }
+          ]
+        },
+        {
+          "wikidataId": "Q1353408",
+          "justwatchId": "tm13251",
+          "title": "墮落天使",
+          "year": 1995,
+          "metadataStatus": "matched",
+          "role": "姊妹作／創作關係（非正式續集）",
+          "evidence": [
+            {
+              "property": "source",
+              "target": "Q1353408",
+              "edgeFrom": "Q766263",
+              "edgeTo": "Q1353408",
+              "sourceUrl": "https://www.janusfilms.com/films/1742",
+              "relation": "companion",
+              "label": "Janus Films: Fallen Angels was originally conceived as a segment of Chungking Express",
+              "sourceType": "distributor",
+              "checkedOn": "2026-11-29"
+            }
+          ]
+        }
+      ]
+    },
+    "墮落天使": {
+      "root": {
+        "id": "Q766263",
+        "title": "重慶森林 · 姊妹作／創作關係",
+        "originalTitle": "Chungking Express",
+        "kind": "companion-works",
+        "sourceUrl": "https://www.wikidata.org/wiki/Q766263"
+      },
+      "partial": false,
+      "members": [
+        {
+          "wikidataId": "Q766263",
+          "justwatchId": "tm112614",
+          "title": "重慶森林",
+          "year": 1994,
+          "metadataStatus": "matched",
+          "role": "姊妹作／創作關係（非正式續集）",
+          "evidence": [
+            {
+              "property": "source",
+              "target": "Q1353408",
+              "edgeFrom": "Q766263",
+              "edgeTo": "Q1353408",
+              "sourceUrl": "https://www.janusfilms.com/films/1742",
+              "relation": "companion",
+              "label": "Janus Films: Fallen Angels was originally conceived as a segment of Chungking Express",
+              "sourceType": "distributor",
+              "checkedOn": "2026-11-29"
+            }
+          ]
+        },
+        {
+          "wikidataId": "Q1353408",
+          "justwatchId": "tm13251",
+          "title": "墮落天使",
+          "year": 1995,
+          "metadataStatus": "matched",
+          "role": "姊妹作／創作關係（非正式續集）",
+          "evidence": [
+            {
+              "property": "source",
+              "target": "Q1353408",
+              "edgeFrom": "Q766263",
+              "edgeTo": "Q1353408",
+              "sourceUrl": "https://www.janusfilms.com/films/1742",
+              "relation": "companion",
+              "label": "Janus Films: Fallen Angels was originally conceived as a segment of Chungking Express",
+              "sourceType": "distributor",
+              "checkedOn": "2026-11-29"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "ambiguousFallenAngels": {
+    "requiresTitleChoice": true,
+    "choices": [
+      {
+        "id": "Q16635665",
+        "title": "墮落天使",
+        "originalTitle": "Fallen",
+        "year": 2016,
+        "type": "movie",
+        "description": "2016 film by Scott Hicks",
+        "country": "",
+        "sourceUrl": "https://www.wikidata.org/wiki/Q16635665"
+      },
+      {
+        "id": "Q1353408",
+        "title": "墮落天使",
+        "originalTitle": "Fallen Angels",
+        "year": 1995,
+        "type": "movie",
+        "description": "1995年香港電影",
+        "country": "香港",
+        "sourceUrl": "https://www.wikidata.org/wiki/Q1353408"
+      },
+      {
+        "id": "Q1497836",
+        "title": "墮落天使",
+        "originalTitle": "Fallen",
+        "year": 2006,
+        "type": "drama",
+        "description": "2006 ABC Family miniseries based on the four-book series of novels by Thomas Sniegoski The Fallen",
+        "country": "",
+        "sourceUrl": "https://www.wikidata.org/wiki/Q1497836"
+      },
+      {
+        "id": "Q4729722",
+        "title": "墮落天使",
+        "originalTitle": "All That Falls Has Wings",
+        "year": 1990,
+        "type": "movie",
+        "description": "1990 film",
+        "country": "",
+        "sourceUrl": "https://www.wikidata.org/wiki/Q4729722"
+      },
+      {
+        "id": "Q16190548",
+        "title": "墮落天使",
+        "originalTitle": "Jazz",
+        "year": 1995,
+        "type": "drama",
+        "description": "television series",
+        "country": "",
+        "sourceUrl": "https://www.wikidata.org/wiki/Q16190548"
+      },
+      {
+        "id": "Q301132",
+        "title": "墮落天使",
+        "originalTitle": "Fallen Angel",
+        "year": 1945,
+        "type": "movie",
+        "description": "1945 film directed by Otto Preminger",
+        "country": "",
+        "sourceUrl": "https://www.wikidata.org/wiki/Q301132"
+      },
+      {
+        "id": "Q2364157",
+        "title": "墮落天使",
+        "originalTitle": "Fallen Angels",
+        "year": 1993,
+        "type": "drama",
+        "description": "1993年的電視節目",
+        "country": "",
+        "sourceUrl": "https://www.wikidata.org/wiki/Q2364157"
+      },
+      {
+        "id": "Q5432300",
+        "title": "墮落天使",
+        "originalTitle": "Falling Angels",
+        "year": 2003,
+        "type": "movie",
+        "description": "2003 film by Scott Smith",
+        "country": "",
+        "sourceUrl": "https://www.wikidata.org/wiki/Q5432300"
+      }
+    ]
+  }
+}
