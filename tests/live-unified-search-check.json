@@ -1,0 +1,139 @@
+{
+  "checkedAt": "2026-11-29T06:05:05.432Z",
+  "verification": "Live API-driven app controller with a test DOM; not browser or iPhone UI verification",
+  "queries": [
+    {
+      "query": "重慶森林",
+      "nameCount": 73,
+      "initiallyAmbiguous": false,
+      "selectedTitle": null,
+      "seriesCount": 2,
+      "members": [
+        {
+          "id": "tm112614",
+          "title": "重庆森林",
+          "memberId": "Q766263",
+          "status": "matched"
+        },
+        {
+          "id": "tm13251",
+          "title": "堕落天使",
+          "memberId": "Q1353408",
+          "status": "matched"
+        }
+      ],
+      "requests": [
+        "/api/search",
+        "/api/series",
+        "/api/series/members",
+        "/api/series/resolve"
+      ]
+    },
+    {
+      "query": "賭神",
+      "nameCount": 72,
+      "initiallyAmbiguous": false,
+      "selectedTitle": null,
+      "seriesCount": 5,
+      "members": [
+        {
+          "id": "tm144139",
+          "title": "赌神",
+          "memberId": "Q629847",
+          "status": "matched"
+        },
+        {
+          "id": "tm151396",
+          "title": "赌侠",
+          "memberId": "Q3109670",
+          "status": "matched"
+        },
+        {
+          "id": "tm9135",
+          "title": "赌侠II之上海滩赌圣",
+          "memberId": "Q4088982",
+          "status": "matched"
+        },
+        {
+          "id": "tm113120",
+          "title": "赌神2",
+          "memberId": "Q702437",
+          "status": "matched"
+        },
+        {
+          "id": "tm104672",
+          "title": "赌神3之少年赌神",
+          "memberId": "Q4911765",
+          "status": "matched"
+        }
+      ],
+      "requests": [
+        "/api/search",
+        "/api/series",
+        "/api/series/members",
+        "/api/series/resolve"
+      ]
+    },
+    {
+      "query": "墮落天使",
+      "nameCount": 79,
+      "initiallyAmbiguous": true,
+      "selectedTitle": "Q1353408",
+      "seriesCount": 2,
+      "members": [
+        {
+          "id": "tm112614",
+          "title": "重庆森林",
+          "memberId": "Q766263",
+          "status": "matched"
+        },
+        {
+          "id": "tm13251",
+          "title": "堕落天使",
+          "memberId": "Q1353408",
+          "status": "matched"
+        }
+      ],
+      "requests": [
+        "/api/search",
+        "/api/series",
+        "/api/series",
+        "/api/series/members",
+        "/api/series/resolve"
+      ]
+    },
+    {
+      "query": "Friends",
+      "nameCount": 83,
+      "initiallyAmbiguous": false,
+      "selectedTitle": null,
+      "seriesCount": 3,
+      "members": [
+        {
+          "id": "ts21698",
+          "title": "老友记",
+          "memberId": "Q79784",
+          "status": "matched"
+        },
+        {
+          "id": "ts22340",
+          "title": "乔伊",
+          "memberId": "Q319817",
+          "status": "matched"
+        },
+        {
+          "id": "tm1042385",
+          "title": "六人行：當我們又在一起",
+          "memberId": "Q106639064",
+          "status": "matched"
+        }
+      ],
+      "requests": [
+        "/api/search",
+        "/api/series",
+        "/api/series/members",
+        "/api/series/resolve"
+      ]
+    }
+  ]
+}
