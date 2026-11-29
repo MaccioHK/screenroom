@@ -1,4 +1,4 @@
-# Screenroom — title-first country search
+# Great Theatre / 大把戲
 
 Production frontend: https://macciohk.github.io/screenroom/
 
@@ -120,3 +120,9 @@ Search accepts Unicode text without requiring a language selector. Name discover
 `englishTitle` is now distinct from `originalTitle`. The API requests JustWatch's English (US/en) title on the exact same node and marks it with `englishTitleStatus` and `englishTitleSource`. The legacy `en` field remains compatible with original-title retrieval and is no longer used as the English display field. Series members can use a sourced Wikidata English label while unresolved, or retain it if exact-ID streaming metadata lacks English. Native-script original names are never relabelled as English, and missing English metadata is explicitly shown rather than invented. English-locale Latin release titles, including accented/romanized titles, and numeric titles are accepted.
 
 Both result groups, same-name choices and detail views show the English line. Detail pages offer Copy English Title with a selectable-text fallback if the browser refuses clipboard access. Old saved canonical titles fetch English metadata by exact ID using `GET /api/titles/english?ids=tm144139,ts219660` (1–8 unique canonical IDs); unknown/mismatched IDs, missing labels and failed requests remain distinct. Enrichment preserves saved status, updates only title-language metadata, and does not reopen a stale detail or change country availability. Existing valid English metadata is retained when a later source response lacks it.
+
+## Brand language
+
+The displayed site name is Great Theatre for English preferences and 大把戲 for Chinese preferences, including regional zh-Hant/zh-Hans variants. A small synchronous head script reads `navigator.languages` followed by `navigator.language`, picks the first supported English/Chinese preference, and defaults to English for other languages. It also responds to the browser's languagechange event. Websites receive browser language preferences rather than unrestricted OS settings.
+
+The document title, header/footer brand, application/Open Graph/Apple home-screen name and poster placeholder follow this choice. The head script sets the language before the branded body is parsed; CSS selects only the matching name. The Chinese interface retains its document language, while the English brand text is marked separately. This changes branding only; URLs, saved-list storage keys and the API are retained.
