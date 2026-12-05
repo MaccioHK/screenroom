@@ -1,0 +1,74 @@
+{
+  "checkedOn": "2026-12-05T05:49:21.524Z",
+  "query": "Terminator 2",
+  "sameNameChoice": true,
+  "root": "Q620588",
+  "steps": [
+    {
+      "position": 1,
+      "id": "Q162255",
+      "englishTitle": "The Terminator",
+      "year": 1984,
+      "canonicalId": "tm163236"
+    },
+    {
+      "position": 2,
+      "id": "Q170564",
+      "englishTitle": "Terminator 2: Judgment Day",
+      "year": 1991,
+      "canonicalId": "tm8613"
+    },
+    {
+      "position": 3,
+      "id": "Q29054009",
+      "englishTitle": "Terminator 3: Rise of the Machines",
+      "year": 2003,
+      "canonicalId": "tm137143"
+    },
+    {
+      "position": 4,
+      "id": "Q191543",
+      "englishTitle": "Terminator Salvation",
+      "year": 2009,
+      "canonicalId": "tm154470"
+    },
+    {
+      "position": 5,
+      "id": "Q15140437",
+      "englishTitle": "Terminator Genisys",
+      "year": 2015,
+      "canonicalId": "tm136924"
+    },
+    {
+      "position": 6,
+      "id": "Q39072454",
+      "englishTitle": "Terminator: Dark Fate",
+      "year": 2019,
+      "canonicalId": "tm12196"
+    }
+  ],
+  "extras": [
+    {
+      "id": "Q728267",
+      "title": "T2 3-D: Battle Across Time"
+    },
+    {
+      "id": "Q94713",
+      "title": "Terminator: The Sarah Connor Chronicles"
+    },
+    {
+      "id": "Q4455892",
+      "title": "Terminator Salvation: The Machinima Series"
+    },
+    {
+      "id": "Q125996495",
+      "title": "Terminator Zero"
+    }
+  ],
+  "partial": false,
+  "sourceComplete": true,
+  "nameResults": 64,
+  "guideRendered": true,
+  "requests": 6,
+  "note": "Live API and app-controller verification; not an iPhone Safari browser test."
+}
