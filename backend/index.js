@@ -1,4 +1,5 @@
 import {fetchEnglishTitles,validateEnglishTitleIds} from './titles.js';
+import {fetchSeasons,fetchSeasonAvailability,validateSeasonParams} from './seasons.js';
 import {findSeries,seriesMembers,resolveSeriesMembers} from './series.js';
 import {searchTitles,fetchAvailability,validateAvailability} from './discovery.js';
 import {parseParams, fetchCatalogue} from './api.js';
@@ -24,6 +25,15 @@ export default {async fetch(request){
  }
  if(url.pathname==='/api/search'){
   try{return Response.json(await searchTitles((url.searchParams.get('q')||'').trim()),{headers});}catch(e){return Response.json({error:e.message},{status:502,headers});}
+ }
+ if(url.pathname==='/api/seasons'){
+  const id=url.searchParams.get('id')||'';try{validateSeasonParams(id);}catch(e){return Response.json({error:e.message},{status:400,headers});}
+  try{return Response.json(await fetchSeasons(id),{headers});}catch(e){return Response.json({error:e.message},{status:502,headers});}
+ }
+ if(url.pathname==='/api/availability/season'){
+  const id=url.searchParams.get('id')||'',seasonId=url.searchParams.get('season')||'',countries=(url.searchParams.get('countries')||'').split(',');
+  try{validateSeasonParams(id,seasonId,countries);}catch(e){return Response.json({error:e.message},{status:400,headers});}
+  try{return Response.json(await fetchSeasonAvailability(id,seasonId,countries),{headers});}catch(e){return Response.json({error:e.message},{status:502,headers});}
  }
  if(url.pathname==='/api/availability'){
   const id=url.searchParams.get('id')||'',countries=(url.searchParams.get('countries')||'').split(',');

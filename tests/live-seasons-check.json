@@ -1,0 +1,141 @@
+{
+  "checkedOn": "2026-12-07T18:48:45.542Z",
+  "title": "Signal",
+  "showId": "ts42257",
+  "seasons": [
+    {
+      "id": "tss64585",
+      "number": 1,
+      "year": 2016,
+      "englishTitle": "Season 1"
+    },
+    {
+      "id": "tss232460",
+      "number": 2,
+      "year": 2026,
+      "englishTitle": "Season 2"
+    }
+  ],
+  "partial": false,
+  "seasonResults": [
+    {
+      "season": 1,
+      "id": "tss64585",
+      "results": [
+        {
+          "country": "TW",
+          "status": "listed",
+          "providers": [
+            "Netflix",
+            "Prime Video",
+            "HBO Max"
+          ]
+        },
+        {
+          "country": "HK",
+          "status": "listed",
+          "providers": [
+            "Netflix",
+            "Prime Video",
+            "HBO Max"
+          ]
+        },
+        {
+          "country": "SG",
+          "status": "listed",
+          "providers": [
+            "Netflix",
+            "Prime Video",
+            "HBO Max"
+          ]
+        },
+        {
+          "country": "TH",
+          "status": "listed",
+          "providers": [
+            "Netflix",
+            "Prime Video",
+            "HBO Max"
+          ]
+        }
+      ]
+    },
+    {
+      "season": 2,
+      "id": "tss232460",
+      "results": [
+        {
+          "country": "TW",
+          "status": "not_listed",
+          "providers": []
+        },
+        {
+          "country": "HK",
+          "status": "not_listed",
+          "providers": []
+        },
+        {
+          "country": "SG",
+          "status": "not_listed",
+          "providers": []
+        },
+        {
+          "country": "TH",
+          "status": "not_listed",
+          "providers": []
+        }
+      ]
+    }
+  ],
+  "officialEntries": [
+    {
+      "provider": "Netflix",
+      "url": "https://www.netflix.com/title/80987077",
+      "countries": [
+        "TW",
+        "HK",
+        "SG",
+        "TH"
+      ],
+      "kind": "show-entry"
+    },
+    {
+      "provider": "Prime Video",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4ff60e59-7b3d-4f49-abd0-e8d94cda8959",
+      "countries": [
+        "TW",
+        "HK",
+        "SG",
+        "TH"
+      ],
+      "kind": "show-entry"
+    },
+    {
+      "provider": "HBO Max",
+      "url": "https://play.hbomax.com/video/watch/a2e344c5-c6df-4762-bc85-d4ee8821dfb0?utm_source=universal_search",
+      "countries": [
+        "TW",
+        "HK",
+        "SG",
+        "TH"
+      ],
+      "kind": "show-entry"
+    }
+  ],
+  "note": "Exact source IDs; season-two empty source rows remain unconfirmed. Official show/episode links are verification entry points, not claims of selected-season availability. iPhone Safari not tested.",
+  "deployedAPI": {
+    "url": "https://screenroom-github-api.will-tony-ch-4601.chatgpt.site",
+    "version": 11,
+    "checkedOn": "2026-12-07T18:51:13.908Z",
+    "requests": 4,
+    "seasons": [
+      1,
+      2
+    ],
+    "parentHBO": true,
+    "season1HBO": true,
+    "season2Unconfirmed": true,
+    "season2OfficialEntryRetained": true,
+    "season2NotMislabelledAsOffer": true
+  }
+}
