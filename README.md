@@ -142,3 +142,17 @@ Whole-show and season results use separate in-memory caches and independent coun
 The HBO Max filter includes direct-service HBO Max/Max names while retaining separately billed Amazon Channels as distinct services. For shows, an official verification section retains trusted exact-show/episode links observed at show level, with an explicit warning that these do not verify the selected season and can open a first-season episode. If there is no sourced HBO entry, the clearly labelled HBO Max homepage remains available for manual searching by the English title. Only HTTPS links on known provider domains are accepted here; no guessed title links or screenshot-derived offers are published as verified availability. This is a transparent fallback for third-party delays, not a claim to have queried a visitor's logged-in HBO account.
 
 Verification includes source/parent-ID failures, season-specific positive/empty rows, stale response cancellation, retries, filters and real Signal season 1/2 source responses in Taiwan, Hong Kong, Singapore and Thailand. `tests/live-seasons-check.json` records the bounded live observations. No iPhone Safari browser QA was available in the managed environment.
+
+## Apple TV platform control
+
+The main platform panel and title-detail dropdown both include Apple TV. One shared provider list drives the detail selector, while tests check that the shipped HTML panel contains the same choices and a visible, enabled Apple TV button. Selecting either control updates the shared filter and top-button pressed state.
+
+The Apple TV filter accepts the direct subscription names Apple TV, Apple TV+ and Apple TV Plus, as well as Apple TV Store and legacy iTunes names. Results retain their original provider labels and subscription/rent/buy kinds. The default subscription mode hides rentals and purchases; selecting “包括租借／購買” reveals separate store rental and purchase groups. Apple TV Amazon Channel remains a separate service under All. Exact show and season identities, unresolved states and saved-list keys are retained.
+
+Official verification accepts only trusted HTTPS Apple TV/iTunes domains, with a labelled Apple TV homepage fallback when no exact show entry exists. These entries do not claim that an unlisted season is available. The existing public API already returns the needed raw Apple provider names; this release requires only frontend publication.
+
+Verification:
+
+- `node tests/apple-tv.test.mjs`: shipped button and dropdown, click state, aliases, filters, modes, missing seasons and official links.
+- `NODE_USE_ENV_PROXY=1 node scripts/check-apple-tv-live.mjs`: actual HTML control passed through the app click handler with live Severance (2022), its first season, and Terminator 2 subscription/store responses.
+- `tests/live-apple-tv-check.json`: bounded live evidence including countries, provider names, kinds and example official URLs. This is controller/API verification, not browser or physical iPhone QA.

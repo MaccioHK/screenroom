@@ -25,3 +25,6 @@
 
 /* Brand name follows the visitor's browser/device language preferences. */
 [data-brand-locale]{display:none!important}:root[data-brand-language="en"] [data-brand-locale="en"],:root[data-brand-language="zh"] [data-brand-locale="zh"]{display:initial!important}.brand-wordmark{white-space:nowrap}.brand-wordmark small{display:block}:root[data-brand-language="en"] .logo{font-size:1.05rem;letter-spacing:-.06em}.footer-brand-line{flex-wrap:wrap;line-height:1.8}.card .poster:before{font-size:clamp(.75rem,1.5vw,1rem);letter-spacing:1px;padding:10px;text-align:center}@media(max-width:650px){:root[data-brand-language="en"] .development-label{display:none}.brand-wordmark{font-size:clamp(1rem,4.5vw,1.125rem)}.brand-wordmark small{font-size:.5625rem;letter-spacing:1.5px}}
+
+/* Apple TV has its own platform control, including on narrow screens. */
+.providers .apple{color:var(--text);font-weight:700;font-style:normal}.providers button[data-provider="Apple TV"]{grid-column:1/-1;min-height:44px}

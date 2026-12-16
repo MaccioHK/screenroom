@@ -1,0 +1,84 @@
+{
+  "checkedOn": "2026-12-16T18:58:24.751Z",
+  "api": "https://screenroom-github-api.will-tony-ch-4601.chatgpt.site",
+  "platformButtons": [
+    "all",
+    "Netflix",
+    "Disney+",
+    "Prime Video",
+    "HBO Max",
+    "Apple TV"
+  ],
+  "sourceButtonVisibleAndEnabled": true,
+  "actualButtonDatasetPassedToClickHandler": "Apple TV",
+  "clickSelectedAppleTV": true,
+  "detailDropdownSelectedAppleTV": true,
+  "subscriptionExample": {
+    "title": "Severance",
+    "id": "ts320458",
+    "groups": [
+      {
+        "provider": "Apple TV",
+        "kind": "subscription",
+        "countries": [
+          "TW",
+          "HK",
+          "US",
+          "GB",
+          "JP"
+        ],
+        "exampleOfficialURL": "https://tv.apple.com/tw/episode/%E5%9C%B0%E7%8D%84%E8%A3%A1%E7%9A%84%E5%A5%BD%E6%B6%88%E6%81%AF/umc.cmc.s80mx1ic96pu6ewupz8pfasf?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.4000%3AVSEVR0560101&showId=umc.cmc.1srk2goyh2q2zdxcx605w8vtx"
+      }
+    ]
+  },
+  "seasonExample": {
+    "showId": "ts320458",
+    "seasonId": "tss329115",
+    "number": 1,
+    "groups": [
+      {
+        "provider": "Apple TV",
+        "kind": "subscription",
+        "countries": [
+          "TW",
+          "HK",
+          "US",
+          "GB",
+          "JP"
+        ],
+        "exampleOfficialURL": "https://tv.apple.com/tw/episode/%E5%9C%B0%E7%8D%84%E8%A3%A1%E7%9A%84%E5%A5%BD%E6%B6%88%E6%81%AF/umc.cmc.s80mx1ic96pu6ewupz8pfasf?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.4000%3AVSEVR0560101&showId=umc.cmc.1srk2goyh2q2zdxcx605w8vtx"
+      }
+    ]
+  },
+  "storeExample": {
+    "title": "Terminator 2: Judgment Day",
+    "id": "tm8613",
+    "hiddenByDefault": true,
+    "groups": [
+      {
+        "provider": "Apple TV Store",
+        "kind": "rent",
+        "countries": [
+          "TW",
+          "US",
+          "GB",
+          "JP"
+        ],
+        "exampleOfficialURL": "https://tv.apple.com/tw/movie/%E9%AD%94%E9%AC%BC%E7%B5%82%E7%B5%90%E8%80%8524k%E6%95%B8%E4%BD%8D%E4%BF%AE%E5%BE%A9%E7%89%88/umc.cmc.1zt8xklrl4a6zim4n4iq2qyp2?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1676625958"
+      },
+      {
+        "provider": "Apple TV Store",
+        "kind": "buy",
+        "countries": [
+          "TW",
+          "US",
+          "GB",
+          "JP"
+        ],
+        "exampleOfficialURL": "https://tv.apple.com/tw/movie/%E9%AD%94%E9%AC%BC%E7%B5%82%E7%B5%90%E8%80%8524k%E6%95%B8%E4%BD%8D%E4%BF%AE%E5%BE%A9%E7%89%88/umc.cmc.1zt8xklrl4a6zim4n4iq2qyp2?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1676625958"
+      }
+    ]
+  },
+  "amazonChannelRemainsSeparate": true,
+  "verificationLimit": "HTML controls, app controller and live API checked. This is not a browser or physical iPhone test."
+}
