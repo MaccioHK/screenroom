@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "大把戲",
+  "short_name": "大把戲",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#151410",
+  "theme_color": "#151410",
+  "icons": [
+    {
+      "src": "icons/icon-192.png?v=20261222-gt-icon",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png?v=20261222-gt-icon",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -28,3 +28,6 @@
 
 /* Apple TV has its own platform control, including on narrow screens. */
 .providers .apple{color:var(--text);font-weight:700;font-style:normal}.providers button[data-provider="Apple TV"]{grid-column:1/-1;min-height:44px}
+
+/* Approved serif/Art Deco camera-and-clapboard mark. */
+.logo{display:block;width:52px;height:52px;flex-shrink:0;object-fit:contain;border-radius:12px;background:transparent}.mini-logo{display:block;width:28px;height:28px;flex-shrink:0;object-fit:contain;border-radius:6px}@media(max-width:650px){.logo{width:44px;height:44px;border-radius:10px}}

@@ -156,3 +156,11 @@ Verification:
 - `node tests/apple-tv.test.mjs`: shipped button and dropdown, click state, aliases, filters, modes, missing seasons and official links.
 - `NODE_USE_ENV_PROXY=1 node scripts/check-apple-tv-live.mjs`: actual HTML control passed through the app click handler with live Severance (2022), its first season, and Terminator 2 subscription/store responses.
 - `tests/live-apple-tv-check.json`: bounded live evidence including countries, provider names, kinds and example official URLs. This is controller/API verification, not browser or physical iPhone QA.
+
+## Approved camera-and-clapboard icon
+
+The site uses the approved GT camera/clapboard artwork blending high-contrast serif lettering with Art Deco inset lines. The exact approved 1254×1254 PNG is preserved in `icons/great-theatre-master.png`; its SHA-256 and source notes are recorded in `icons/source.json`. Other PNG/ICO assets are resized exports of that artwork, without a regenerated design.
+
+The header and footer use the 128px export. Browsers receive 16px/32px PNG favicons and a 16px/32px/48px ICO; iPhone Add to Home Screen receives an opaque 180px Apple touch icon. English and Chinese manifests share one application identity and 192px/512px icons. The existing device-language branding selects the corresponding manifest name. Display mode remains browser-based. An existing iPhone Home Screen shortcut can retain its cached old icon; add the site again in Safari if needed.
+
+Run `node scripts/check-brand-assets.mjs` to verify the approved master hash, image dimensions, ICO frames, page asset links, repository-relative manifest paths and seven language-selection/change cases. This verifies assets and language behaviour without claiming a physical iPhone browser test.

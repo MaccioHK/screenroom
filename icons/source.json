@@ -1,0 +1,11 @@
+{
+  "design": "Approved GT serif + Art Deco camera and clapboard",
+  "approved_source_filename": "great-theatre-serif-deco-icon.png",
+  "master": "great-theatre-master.png",
+  "sha256": "5f9d78cadc2b716cbc7c06614224ed5b1bf8deba1279a96c92ba4f9bbd9722d6",
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "exports": "Same approved artwork, resized for web icon formats. No regenerated design."
+}

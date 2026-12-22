@@ -7,6 +7,8 @@
     document.documentElement.setAttribute('data-brand-language', preferred);
     document.documentElement.style.setProperty('--brand-placeholder', JSON.stringify(name));
     document.title = name;
+    const manifest = document.querySelector('#appManifest');
+    if (manifest) manifest.setAttribute('href', (preferred === 'zh' ? 'site.zh.webmanifest' : 'site.webmanifest') + '?v=20261222-gt-icon');
     const title = document.querySelector('title');
     if (title) title.setAttribute('lang', preferred === 'zh' ? 'zh-Hant' : 'en');
     for (const selector of ['meta[name="application-name"]', 'meta[name="apple-mobile-web-app-title"]', 'meta[property="og:site_name"]', 'meta[property="og:title"]']) {
